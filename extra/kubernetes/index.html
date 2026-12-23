@@ -134,33 +134,33 @@ while Kubernetes natively supports it.</p>
 </section><section>
 <h3 id="an-example-of-existing-kubernetes-resource-types">An example of existing Kubernetes resource types</h3>
 <div class="custom">
-<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="nohighlight" data-noescape=""><span style="display:flex;"><span>NAME                              SHORTNAMES   API VERSION                            NAMESPACED   KIND                   
-</span></span><span style="display:flex;"><span>namespaces                        ns           v1                                     <span style="color:#038">false</span>        Namespace              
-</span></span><span style="display:flex;"><span>nodes                             no           v1                                     <span style="color:#038">false</span>        Node                   
-</span></span><span style="display:flex;"><span>persistentvolumeclaims            pvc          v1                                     <span style="color:#038">true</span>         PersistentVolumeClaim  
-</span></span><span style="display:flex;"><span>persistentvolumes                 pv           v1                                     <span style="color:#038">false</span>        PersistentVolume       
-</span></span><span style="display:flex;"><span>pods                              po           v1                                     <span style="color:#038">true</span>         Pod                    
-</span></span><span style="display:flex;"><span>podtemplates                                   v1                                     <span style="color:#038">true</span>         PodTemplate            
-</span></span><span style="display:flex;"><span>replicationcontrollers            rc           v1                                     <span style="color:#038">true</span>         ReplicationController  
-</span></span><span style="display:flex;"><span>resourcequotas                    quota        v1                                     <span style="color:#038">true</span>         ResourceQuota          
-</span></span><span style="display:flex;"><span>secrets                                        v1                                     <span style="color:#038">true</span>         Secret                 
-</span></span><span style="display:flex;"><span>serviceaccounts                   sa           v1                                     <span style="color:#038">true</span>         ServiceAccount         
-</span></span><span style="display:flex;"><span>services                          svc          v1                                     <span style="color:#038">true</span>         Service                
-</span></span><span style="display:flex;"><span>apiservices                                    apiregistration.k8s.io/v1              <span style="color:#038">false</span>        APIService             
-</span></span><span style="display:flex;"><span>replicasets                       rs           apps/v1                                <span style="color:#038">true</span>         ReplicaSet             
-</span></span><span style="display:flex;"><span>deployments                       deploy       apps/v1                                <span style="color:#038">true</span>         Deployment             
-</span></span><span style="display:flex;"><span>statefulsets                      sts          apps/v1                                <span style="color:#038">true</span>         StatefulSet            
-</span></span><span style="display:flex;"><span>horizontalpodautoscalers          hpa          autoscaling/v2                         <span style="color:#038">true</span>         HorizontalPodAutoscaler
-</span></span><span style="display:flex;"><span>cronjobs                          cj           batch/v1                               <span style="color:#038">true</span>         CronJob                
-</span></span><span style="display:flex;"><span><span style="color:#038">jobs</span>                                           batch/v1                               <span style="color:#038">true</span>         Job                    
-</span></span><span style="display:flex;"><span>nodes                                          metrics.k8s.io/v1beta1                 <span style="color:#038">false</span>        NodeMetrics            
-</span></span><span style="display:flex;"><span>pods                                           metrics.k8s.io/v1beta1                 <span style="color:#038">true</span>         PodMetrics             
-</span></span><span style="display:flex;"><span>clusterrolebindings                            rbac.authorization.k8s.io/v1           <span style="color:#038">false</span>        ClusterRoleBinding
-</span></span><span style="display:flex;"><span>clusterroles                                   rbac.authorization.k8s.io/v1           <span style="color:#038">false</span>        ClusterRole 
-</span></span><span style="display:flex;"><span>rolebindings                                   rbac.authorization.k8s.io/v1           <span style="color:#038">true</span>         RoleBinding 
-</span></span><span style="display:flex;"><span>roles                                          rbac.authorization.k8s.io/v1           <span style="color:#038">true</span>         Role        
-</span></span><span style="display:flex;"><span>storageclasses                    sc           storage.k8s.io/v1                      <span style="color:#038">false</span>        StorageClass
-</span></span><span style="display:flex;"><span>volumeattachments                              storage.k8s.io/v1                      <span style="color:#038">false</span>        VolumeAttachment
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;tab-size:4;-webkit-text-size-adjust:none"><code class="nohighlight" data-noescape=""><span style="display:flex"><span>NAME                              SHORTNAMES   API VERSION                            NAMESPACED   KIND                   
+</span></span><span style="display:flex"><span>namespaces                        ns           v1                                     <span style="color:#038">false</span>        Namespace              
+</span></span><span style="display:flex"><span>nodes                             no           v1                                     <span style="color:#038">false</span>        Node                   
+</span></span><span style="display:flex"><span>persistentvolumeclaims            pvc          v1                                     <span style="color:#038">true</span>         PersistentVolumeClaim  
+</span></span><span style="display:flex"><span>persistentvolumes                 pv           v1                                     <span style="color:#038">false</span>        PersistentVolume       
+</span></span><span style="display:flex"><span>pods                              po           v1                                     <span style="color:#038">true</span>         Pod                    
+</span></span><span style="display:flex"><span>podtemplates                                   v1                                     <span style="color:#038">true</span>         PodTemplate            
+</span></span><span style="display:flex"><span>replicationcontrollers            rc           v1                                     <span style="color:#038">true</span>         ReplicationController  
+</span></span><span style="display:flex"><span>resourcequotas                    quota        v1                                     <span style="color:#038">true</span>         ResourceQuota          
+</span></span><span style="display:flex"><span>secrets                                        v1                                     <span style="color:#038">true</span>         Secret                 
+</span></span><span style="display:flex"><span>serviceaccounts                   sa           v1                                     <span style="color:#038">true</span>         ServiceAccount         
+</span></span><span style="display:flex"><span>services                          svc          v1                                     <span style="color:#038">true</span>         Service                
+</span></span><span style="display:flex"><span>apiservices                                    apiregistration.k8s.io/v1              <span style="color:#038">false</span>        APIService             
+</span></span><span style="display:flex"><span>replicasets                       rs           apps/v1                                <span style="color:#038">true</span>         ReplicaSet             
+</span></span><span style="display:flex"><span>deployments                       deploy       apps/v1                                <span style="color:#038">true</span>         Deployment             
+</span></span><span style="display:flex"><span>statefulsets                      sts          apps/v1                                <span style="color:#038">true</span>         StatefulSet            
+</span></span><span style="display:flex"><span>horizontalpodautoscalers          hpa          autoscaling/v2                         <span style="color:#038">true</span>         HorizontalPodAutoscaler
+</span></span><span style="display:flex"><span>cronjobs                          cj           batch/v1                               <span style="color:#038">true</span>         CronJob                
+</span></span><span style="display:flex"><span><span style="color:#038">jobs</span>                                           batch/v1                               <span style="color:#038">true</span>         Job                    
+</span></span><span style="display:flex"><span>nodes                                          metrics.k8s.io/v1beta1                 <span style="color:#038">false</span>        NodeMetrics            
+</span></span><span style="display:flex"><span>pods                                           metrics.k8s.io/v1beta1                 <span style="color:#038">true</span>         PodMetrics             
+</span></span><span style="display:flex"><span>clusterrolebindings                            rbac.authorization.k8s.io/v1           <span style="color:#038">false</span>        ClusterRoleBinding
+</span></span><span style="display:flex"><span>clusterroles                                   rbac.authorization.k8s.io/v1           <span style="color:#038">false</span>        ClusterRole 
+</span></span><span style="display:flex"><span>rolebindings                                   rbac.authorization.k8s.io/v1           <span style="color:#038">true</span>         RoleBinding 
+</span></span><span style="display:flex"><span>roles                                          rbac.authorization.k8s.io/v1           <span style="color:#038">true</span>         Role        
+</span></span><span style="display:flex"><span>storageclasses                    sc           storage.k8s.io/v1                      <span style="color:#038">false</span>        StorageClass
+</span></span><span style="display:flex"><span>volumeattachments                              storage.k8s.io/v1                      <span style="color:#038">false</span>        VolumeAttachment
 </span></span></code></pre></div></div>
 <br>
 <p>And the list goes on…</p>
@@ -376,52 +376,52 @@ while Kubernetes natively supports it.</p>
 </section><section>
 <h2 id="kubernetes-objects-pods-2">Kubernetes objects: Pods</h2>
 <div class="custom">
-<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="nohighlight" data-noescape=""><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">apiVersion</span>:<span style="color:#bbb"> </span>v1<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">kind</span>:<span style="color:#bbb"> </span>Pod<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">metadata</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>hello-world<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">spec</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">containers</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span>- <span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>hello<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">image</span>:<span style="color:#bbb"> </span>busybox:latest<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">command</span>:<span style="color:#bbb"> </span>[<span style="color:#d20;background-color:#fff0f0">'sh'</span>,<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">'-c'</span>,<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">'echo "Hello, Kubernetes!" &amp;&amp; sleep 3600'</span>]<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">restartPolicy</span>:<span style="color:#bbb"> </span>OnFailure<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">imagePullPolicy</span>:<span style="color:#bbb"> </span>IfNotPresent<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">resources</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">requests</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">memory</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"64Mi"</span><span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">cpu</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"250m"</span><span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">limits</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">memory</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"128Mi"</span><span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">cpu</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"500m"</span><span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">ports</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span>- <span style="color:#b06;font-weight:bold">containerPort</span>:<span style="color:#bbb"> </span><span style="color:#00d;font-weight:bold">80</span><span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">protocol</span>:<span style="color:#bbb"> </span>TCP</span></span></code></pre></div>
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;tab-size:4;-webkit-text-size-adjust:none"><code class="nohighlight" data-noescape=""><span style="display:flex"><span><span style="color:#b06;font-weight:bold">apiVersion</span>:<span style="color:#bbb"> </span>v1<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">kind</span>:<span style="color:#bbb"> </span>Pod<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">metadata</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>hello-world<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">spec</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">containers</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span>- <span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>hello<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">image</span>:<span style="color:#bbb"> </span>busybox:latest<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">command</span>:<span style="color:#bbb"> </span>[<span style="color:#d20;background-color:#fff0f0">'sh'</span>,<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">'-c'</span>,<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">'echo "Hello, Kubernetes!" &amp;&amp; sleep 3600'</span>]<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">restartPolicy</span>:<span style="color:#bbb"> </span>OnFailure<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">imagePullPolicy</span>:<span style="color:#bbb"> </span>IfNotPresent<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">resources</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">requests</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">memory</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"64Mi"</span><span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">cpu</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"250m"</span><span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">limits</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">memory</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"128Mi"</span><span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">cpu</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"500m"</span><span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">ports</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span>- <span style="color:#b06;font-weight:bold">containerPort</span>:<span style="color:#bbb"> </span><span style="color:#00d;font-weight:bold">80</span><span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">protocol</span>:<span style="color:#bbb"> </span>TCP</span></span></code></pre></div>
 </div> 
 </section><section>
 <h2 id="kubernetes-objects-pods-3">Kubernetes objects: Pods</h2>
 <div class="custom">
-<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="nohighlight" data-noescape=""><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">apiVersion</span>:<span style="color:#bbb"> </span>v1<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">kind</span>:<span style="color:#bbb"> </span>Pod<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">metadata</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>hello-world<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">spec</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">containers</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span>- <span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>hello<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">image</span>:<span style="color:#bbb"> </span>busybox:latest<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">command</span>:<span style="color:#bbb"> </span>[<span style="color:#d20;background-color:#fff0f0">'sh'</span>,<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">'-c'</span>,<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">'echo "Hello, Kubernetes!" &amp;&amp; sleep 3600'</span>]<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">restartPolicy</span>:<span style="color:#bbb"> </span>OnFailure<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">imagePullPolicy</span>:<span style="color:#bbb"> </span>IfNotPresent<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">resources</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">requests</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">memory</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"64Mi"</span><span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">cpu</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"250m"</span><span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">limits</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">memory</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"128Mi"</span><span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">cpu</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"500m"</span><span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">ports</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span>- <span style="color:#b06;font-weight:bold">containerPort</span>:<span style="color:#bbb"> </span><span style="color:#00d;font-weight:bold">80</span><span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">protocol</span>:<span style="color:#bbb"> </span>TCP</span></span></code></pre></div>
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;tab-size:4;-webkit-text-size-adjust:none"><code class="nohighlight" data-noescape=""><span style="display:flex"><span><span style="color:#b06;font-weight:bold">apiVersion</span>:<span style="color:#bbb"> </span>v1<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">kind</span>:<span style="color:#bbb"> </span>Pod<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">metadata</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>hello-world<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">spec</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">containers</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span>- <span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>hello<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">image</span>:<span style="color:#bbb"> </span>busybox:latest<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">command</span>:<span style="color:#bbb"> </span>[<span style="color:#d20;background-color:#fff0f0">'sh'</span>,<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">'-c'</span>,<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">'echo "Hello, Kubernetes!" &amp;&amp; sleep 3600'</span>]<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">restartPolicy</span>:<span style="color:#bbb"> </span>OnFailure<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">imagePullPolicy</span>:<span style="color:#bbb"> </span>IfNotPresent<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">resources</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">requests</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">memory</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"64Mi"</span><span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">cpu</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"250m"</span><span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">limits</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">memory</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"128Mi"</span><span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">cpu</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"500m"</span><span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">ports</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span>- <span style="color:#b06;font-weight:bold">containerPort</span>:<span style="color:#bbb"> </span><span style="color:#00d;font-weight:bold">80</span><span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">protocol</span>:<span style="color:#bbb"> </span>TCP</span></span></code></pre></div>
 </div> 
 <div class="overlay">
    <div class="restart-policy"></div>
@@ -429,27 +429,27 @@ while Kubernetes natively supports it.</p>
 </section><section>
 <h2 id="kubernetes-objects-pods-4">Kubernetes objects: Pods</h2>
 <div class="custom">
-<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="nohighlight" data-noescape=""><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">apiVersion</span>:<span style="color:#bbb"> </span>v1<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">kind</span>:<span style="color:#bbb"> </span>Pod<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">metadata</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>hello-world<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">spec</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">containers</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span>- <span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>hello<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">image</span>:<span style="color:#bbb"> </span>busybox:latest<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">command</span>:<span style="color:#bbb"> </span>[<span style="color:#d20;background-color:#fff0f0">'sh'</span>,<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">'-c'</span>,<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">'echo "Hello, Kubernetes!" &amp;&amp; sleep 3600'</span>]<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">restartPolicy</span>:<span style="color:#bbb"> </span>OnFailure<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">imagePullPolicy</span>:<span style="color:#bbb"> </span>IfNotPresent<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">resources</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">requests</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">memory</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"64Mi"</span><span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">cpu</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"250m"</span><span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">limits</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">memory</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"128Mi"</span><span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">cpu</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"500m"</span><span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">ports</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span>- <span style="color:#b06;font-weight:bold">containerPort</span>:<span style="color:#bbb"> </span><span style="color:#00d;font-weight:bold">80</span><span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">protocol</span>:<span style="color:#bbb"> </span>TCP</span></span></code></pre></div>
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;tab-size:4;-webkit-text-size-adjust:none"><code class="nohighlight" data-noescape=""><span style="display:flex"><span><span style="color:#b06;font-weight:bold">apiVersion</span>:<span style="color:#bbb"> </span>v1<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">kind</span>:<span style="color:#bbb"> </span>Pod<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">metadata</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>hello-world<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">spec</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">containers</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span>- <span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>hello<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">image</span>:<span style="color:#bbb"> </span>busybox:latest<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">command</span>:<span style="color:#bbb"> </span>[<span style="color:#d20;background-color:#fff0f0">'sh'</span>,<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">'-c'</span>,<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">'echo "Hello, Kubernetes!" &amp;&amp; sleep 3600'</span>]<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">restartPolicy</span>:<span style="color:#bbb"> </span>OnFailure<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">imagePullPolicy</span>:<span style="color:#bbb"> </span>IfNotPresent<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">resources</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">requests</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">memory</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"64Mi"</span><span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">cpu</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"250m"</span><span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">limits</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">memory</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"128Mi"</span><span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">cpu</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"500m"</span><span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">ports</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span>- <span style="color:#b06;font-weight:bold">containerPort</span>:<span style="color:#bbb"> </span><span style="color:#00d;font-weight:bold">80</span><span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">protocol</span>:<span style="color:#bbb"> </span>TCP</span></span></code></pre></div>
 </div> 
 <div class="overlay">
    <div class="image-pull-policy"></div>
@@ -457,27 +457,27 @@ while Kubernetes natively supports it.</p>
 </section><section>
 <h2 id="kubernetes-objects-pods-5">Kubernetes objects: Pods</h2>
 <div class="custom">
-<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="nohighlight" data-noescape=""><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">apiVersion</span>:<span style="color:#bbb"> </span>v1<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">kind</span>:<span style="color:#bbb"> </span>Pod<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">metadata</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>hello-world<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">spec</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">containers</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span>- <span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>hello<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">image</span>:<span style="color:#bbb"> </span>busybox:latest<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">command</span>:<span style="color:#bbb"> </span>[<span style="color:#d20;background-color:#fff0f0">'sh'</span>,<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">'-c'</span>,<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">'echo "Hello, Kubernetes!" &amp;&amp; sleep 3600'</span>]<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">restartPolicy</span>:<span style="color:#bbb"> </span>OnFailure<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">imagePullPolicy</span>:<span style="color:#bbb"> </span>IfNotPresent<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">resources</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">requests</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">memory</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"64Mi"</span><span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">cpu</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"250m"</span><span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">limits</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">memory</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"128Mi"</span><span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">cpu</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"500m"</span><span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">ports</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span>- <span style="color:#b06;font-weight:bold">containerPort</span>:<span style="color:#bbb"> </span><span style="color:#00d;font-weight:bold">80</span><span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">protocol</span>:<span style="color:#bbb"> </span>TCP</span></span></code></pre></div>
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;tab-size:4;-webkit-text-size-adjust:none"><code class="nohighlight" data-noescape=""><span style="display:flex"><span><span style="color:#b06;font-weight:bold">apiVersion</span>:<span style="color:#bbb"> </span>v1<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">kind</span>:<span style="color:#bbb"> </span>Pod<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">metadata</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>hello-world<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">spec</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">containers</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span>- <span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>hello<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">image</span>:<span style="color:#bbb"> </span>busybox:latest<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">command</span>:<span style="color:#bbb"> </span>[<span style="color:#d20;background-color:#fff0f0">'sh'</span>,<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">'-c'</span>,<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">'echo "Hello, Kubernetes!" &amp;&amp; sleep 3600'</span>]<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">restartPolicy</span>:<span style="color:#bbb"> </span>OnFailure<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">imagePullPolicy</span>:<span style="color:#bbb"> </span>IfNotPresent<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">resources</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">requests</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">memory</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"64Mi"</span><span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">cpu</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"250m"</span><span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">limits</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">memory</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"128Mi"</span><span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">cpu</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"500m"</span><span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">ports</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span>- <span style="color:#b06;font-weight:bold">containerPort</span>:<span style="color:#bbb"> </span><span style="color:#00d;font-weight:bold">80</span><span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">protocol</span>:<span style="color:#bbb"> </span>TCP</span></span></code></pre></div>
 </div> 
 <div class="overlay">
    <div class="resources"></div>
@@ -507,27 +507,27 @@ You can also use the power-of-two equivalents, such as Ei, Pi, Ti, Gi, Mi, Ki. <
 </section><section>
 <h2 id="kubernetes-objects-pods-6">Kubernetes objects: Pods</h2>
 <div class="custom">
-<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="nohighlight" data-noescape=""><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">apiVersion</span>:<span style="color:#bbb"> </span>v1<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">kind</span>:<span style="color:#bbb"> </span>Pod<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">metadata</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>hello-world<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">spec</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">containers</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span>- <span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>hello<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">image</span>:<span style="color:#bbb"> </span>busybox:latest<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">command</span>:<span style="color:#bbb"> </span>[<span style="color:#d20;background-color:#fff0f0">'sh'</span>,<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">'-c'</span>,<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">'echo "Hello, Kubernetes!" &amp;&amp; sleep 3600'</span>]<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">restartPolicy</span>:<span style="color:#bbb"> </span>OnFailure<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">imagePullPolicy</span>:<span style="color:#bbb"> </span>IfNotPresent<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">resources</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">requests</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">memory</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"64Mi"</span><span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">cpu</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"250m"</span><span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">limits</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">memory</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"128Mi"</span><span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">cpu</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"500m"</span><span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">ports</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span>- <span style="color:#b06;font-weight:bold">containerPort</span>:<span style="color:#bbb"> </span><span style="color:#00d;font-weight:bold">80</span><span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">protocol</span>:<span style="color:#bbb"> </span>TCP</span></span></code></pre></div>
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;tab-size:4;-webkit-text-size-adjust:none"><code class="nohighlight" data-noescape=""><span style="display:flex"><span><span style="color:#b06;font-weight:bold">apiVersion</span>:<span style="color:#bbb"> </span>v1<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">kind</span>:<span style="color:#bbb"> </span>Pod<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">metadata</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>hello-world<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">spec</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">containers</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span>- <span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>hello<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">image</span>:<span style="color:#bbb"> </span>busybox:latest<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">command</span>:<span style="color:#bbb"> </span>[<span style="color:#d20;background-color:#fff0f0">'sh'</span>,<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">'-c'</span>,<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">'echo "Hello, Kubernetes!" &amp;&amp; sleep 3600'</span>]<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">restartPolicy</span>:<span style="color:#bbb"> </span>OnFailure<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">imagePullPolicy</span>:<span style="color:#bbb"> </span>IfNotPresent<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">resources</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">requests</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">memory</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"64Mi"</span><span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">cpu</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"250m"</span><span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">limits</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">memory</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"128Mi"</span><span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">cpu</span>:<span style="color:#bbb"> </span><span style="color:#d20;background-color:#fff0f0">"500m"</span><span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">ports</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span>- <span style="color:#b06;font-weight:bold">containerPort</span>:<span style="color:#bbb"> </span><span style="color:#00d;font-weight:bold">80</span><span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">protocol</span>:<span style="color:#bbb"> </span>TCP</span></span></code></pre></div>
 </div> 
 <div class="overlay">
    <div class="ports"></div>
@@ -538,27 +538,27 @@ You can also use the power-of-two equivalents, such as Ei, Pi, Ti, Gi, Mi, Ki. <
 <div class="multiCol">
     <div class="col  ">
     <div class="custom">
-<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="nohighlight" data-noescape=""><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">apiVersion</span>:<span style="color:#bbb"> </span>apps/v1<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">kind</span>:<span style="color:#bbb"> </span>Deployment<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">metadata</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>nginx-deployment<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">labels</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">app</span>:<span style="color:#bbb"> </span>nginx<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">spec</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">replicas</span>:<span style="color:#bbb"> </span><span style="color:#00d;font-weight:bold">3</span><span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">selector</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">matchLabels</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">app</span>:<span style="color:#bbb"> </span>nginx<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">template</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">metadata</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">labels</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">app</span>:<span style="color:#bbb"> </span>nginx<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">spec</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">containers</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span>- <span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>nginx<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">image</span>:<span style="color:#bbb"> </span>nginx:1.14.2<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">ports</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span>- <span style="color:#b06;font-weight:bold">containerPort</span>:<span style="color:#bbb"> </span><span style="color:#00d;font-weight:bold">80</span><span style="color:#bbb">               
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;tab-size:4;-webkit-text-size-adjust:none"><code class="nohighlight" data-noescape=""><span style="display:flex"><span><span style="color:#b06;font-weight:bold">apiVersion</span>:<span style="color:#bbb"> </span>apps/v1<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">kind</span>:<span style="color:#bbb"> </span>Deployment<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">metadata</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>nginx-deployment<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">labels</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">app</span>:<span style="color:#bbb"> </span>nginx<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">spec</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">replicas</span>:<span style="color:#bbb"> </span><span style="color:#00d;font-weight:bold">3</span><span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">selector</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">matchLabels</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">app</span>:<span style="color:#bbb"> </span>nginx<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">template</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">metadata</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">labels</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">app</span>:<span style="color:#bbb"> </span>nginx<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">spec</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">containers</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span>- <span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>nginx<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">image</span>:<span style="color:#bbb"> </span>nginx:1.14.2<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">ports</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span>- <span style="color:#b06;font-weight:bold">containerPort</span>:<span style="color:#bbb"> </span><span style="color:#00d;font-weight:bold">80</span><span style="color:#bbb">               
 </span></span></span></code></pre></div></div>
 </div>
 <div class="col  ">
@@ -580,27 +580,27 @@ You can also use the power-of-two equivalents, such as Ei, Pi, Ti, Gi, Mi, Ki. <
 <div class="multiCol">
     <div class="col  ">
     <div class="custom">
-<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="nohighlight" data-noescape=""><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">apiVersion</span>:<span style="color:#bbb"> </span>apps/v1<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">kind</span>:<span style="color:#bbb"> </span>Deployment<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">metadata</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>nginx-deployment<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">labels</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">app</span>:<span style="color:#bbb"> </span>nginx<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">spec</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">replicas</span>:<span style="color:#bbb"> </span><span style="color:#00d;font-weight:bold">3</span><span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">selector</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">matchLabels</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">app</span>:<span style="color:#bbb"> </span>nginx<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">template</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">metadata</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">labels</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">app</span>:<span style="color:#bbb"> </span>nginx<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">spec</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">containers</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span>- <span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>nginx<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">image</span>:<span style="color:#bbb"> </span>nginx:1.14.2<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">ports</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span>- <span style="color:#b06;font-weight:bold">containerPort</span>:<span style="color:#bbb"> </span><span style="color:#00d;font-weight:bold">80</span><span style="color:#bbb">               
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;tab-size:4;-webkit-text-size-adjust:none"><code class="nohighlight" data-noescape=""><span style="display:flex"><span><span style="color:#b06;font-weight:bold">apiVersion</span>:<span style="color:#bbb"> </span>apps/v1<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">kind</span>:<span style="color:#bbb"> </span>Deployment<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">metadata</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>nginx-deployment<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">labels</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">app</span>:<span style="color:#bbb"> </span>nginx<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">spec</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">replicas</span>:<span style="color:#bbb"> </span><span style="color:#00d;font-weight:bold">3</span><span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">selector</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">matchLabels</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">app</span>:<span style="color:#bbb"> </span>nginx<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">template</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">metadata</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">labels</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">app</span>:<span style="color:#bbb"> </span>nginx<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">spec</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">containers</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span>- <span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>nginx<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">image</span>:<span style="color:#bbb"> </span>nginx:1.14.2<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">ports</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span>- <span style="color:#b06;font-weight:bold">containerPort</span>:<span style="color:#bbb"> </span><span style="color:#00d;font-weight:bold">80</span><span style="color:#bbb">               
 </span></span></span></code></pre></div></div>
 </div>
 <div class="col  ">
@@ -627,7 +627,7 @@ You can also use the power-of-two equivalents, such as Ei, Pi, Ti, Gi, Mi, Ki. <
 Since a <code>Deployment</code> object manages a <code>ReplicaSet</code>, users can dynamically scale the number of <code>Pod</code>s using:
 </div>
 <div class="custom">
-<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="nohighlight" data-noescape=""><span style="display:flex;"><span>kubectl scale deployment &lt;name&gt; --replicas=&lt;number&gt;
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;tab-size:4;-webkit-text-size-adjust:none"><code class="nohighlight" data-noescape=""><span style="display:flex"><span>kubectl scale deployment &lt;name&gt; --replicas=&lt;number&gt;
 </span></span></code></pre></div></div>
 </section><section>
 <h2 id="kubernetes-objects-services">Kubernetes objects: Services</h2>
@@ -773,7 +773,7 @@ As nodes are removed from the cluster, those Pods are garbage collected.</p>
 </section><section>
 <h2 id="minikube">Minikube</h2>
 <div class="custom">
-<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="nohighlight" data-noescape=""><span style="display:flex;"><span>minikube start --driver=<span style="color:#d20;background-color:#fff0f0">'virtualbox'</span> --extra-config=kubelet.housekeeping-interval=10s</span></span></code></pre></div>
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;tab-size:4;-webkit-text-size-adjust:none"><code class="nohighlight" data-noescape=""><span style="display:flex"><span>minikube start --driver=<span style="color:#d20;background-color:#fff0f0">'virtualbox'</span> --extra-config=kubelet.housekeeping-interval=10s</span></span></code></pre></div>
 </div>
 <br>
 <blockquote>
@@ -789,19 +789,19 @@ As nodes are removed from the cluster, those Pods are garbage collected.</p>
 </section><section>
 <h2 id="minikube-1">Minikube</h2>
 <div class="custom">
-<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="nohighlight" data-noescape=""><span style="display:flex;"><span>$ minikube start
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span>😄  minikube v1.32.0 on Arch 23.1.0
-</span></span><span style="display:flex;"><span>✨  Using the virtualbox driver based on existing profile
-</span></span><span style="display:flex;"><span>👍  Starting control plane node minikube in cluster minikube
-</span></span><span style="display:flex;"><span>🔄  Restarting existing virtualbox VM <span style="color:#080;font-weight:bold">for</span> <span style="color:#d20;background-color:#fff0f0">"minikube"</span> ...
-</span></span><span style="display:flex;"><span>🐳  Preparing Kubernetes v1.28.3 on Docker 24.0.7 ...
-</span></span><span style="display:flex;"><span>    ▪️ kubelet.housekeeping-interval=10s
-</span></span><span style="display:flex;"><span>🔗  Configuring bridge CNI (Container Networking Interface) ...
-</span></span><span style="display:flex;"><span>    ▪️ Using image gcr.io/k8s-minikube/storage-provisioner:v5
-</span></span><span style="display:flex;"><span>🔎  Verifying Kubernetes components...
-</span></span><span style="display:flex;"><span>🌟  Enabled addons: storage-provisioner, default-storageclass
-</span></span><span style="display:flex;"><span>🏄  Done! kubectl is now configured to use <span style="color:#d20;background-color:#fff0f0">"minikube"</span> cluster and <span style="color:#d20;background-color:#fff0f0">"default"</span> namespace by default
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;tab-size:4;-webkit-text-size-adjust:none"><code class="nohighlight" data-noescape=""><span style="display:flex"><span>$ minikube start
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span>😄  minikube v1.32.0 on Arch 23.1.0
+</span></span><span style="display:flex"><span>✨  Using the virtualbox driver based on existing profile
+</span></span><span style="display:flex"><span>👍  Starting control plane node minikube in cluster minikube
+</span></span><span style="display:flex"><span>🔄  Restarting existing virtualbox VM <span style="color:#080;font-weight:bold">for</span> <span style="color:#d20;background-color:#fff0f0">"minikube"</span> ...
+</span></span><span style="display:flex"><span>🐳  Preparing Kubernetes v1.28.3 on Docker 24.0.7 ...
+</span></span><span style="display:flex"><span>    ▪️ kubelet.housekeeping-interval=10s
+</span></span><span style="display:flex"><span>🔗  Configuring bridge CNI (Container Networking Interface) ...
+</span></span><span style="display:flex"><span>    ▪️ Using image gcr.io/k8s-minikube/storage-provisioner:v5
+</span></span><span style="display:flex"><span>🔎  Verifying Kubernetes components...
+</span></span><span style="display:flex"><span>🌟  Enabled addons: storage-provisioner, default-storageclass
+</span></span><span style="display:flex"><span>🏄  Done! kubectl is now configured to use <span style="color:#d20;background-color:#fff0f0">"minikube"</span> cluster and <span style="color:#d20;background-color:#fff0f0">"default"</span> namespace by default
 </span></span></code></pre></div></div>
 <h3 id="what-happened">What happened?</h3>
 <ul>
@@ -865,12 +865,12 @@ Useful commands:
 <p>After a successful installation, you can verify that kubectl is correctly connected to your minikube cluster</p>
 <br>
 <div class="custom">
-<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="nohighlight" data-noescape=""><span style="display:flex;"><span>$ kubectl cluster-info
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span>Kubernetes control plane is running at https://192.168.59.101:8443
-</span></span><span style="display:flex;"><span>CoreDNS is running at https://192.168.59.101:8443/api/v1/namespaces/kube-system/services/kube-dns:dns/proxy
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span>To further debug and diagnose cluster problems, use <span style="color:#d20;background-color:#fff0f0">'kubectl cluster-info dump'</span>.
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;tab-size:4;-webkit-text-size-adjust:none"><code class="nohighlight" data-noescape=""><span style="display:flex"><span>$ kubectl cluster-info
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span>Kubernetes control plane is running at https://192.168.59.101:8443
+</span></span><span style="display:flex"><span>CoreDNS is running at https://192.168.59.101:8443/api/v1/namespaces/kube-system/services/kube-dns:dns/proxy
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span>To further debug and diagnose cluster problems, use <span style="color:#d20;background-color:#fff0f0">'kubectl cluster-info dump'</span>.
 </span></span></code></pre></div></div>
 <br>
 <b class="center">
@@ -886,76 +886,76 @@ Let's look into the <code>~/.kube/config</code> file, or also use <code>kubectl 
 The output is something like this:
 </div>
 <div class="custom">
-<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="nohighlight" data-noescape=""><span style="display:flex;"><span>$ kubectl config view
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span>apiVersion: v1
-</span></span><span style="display:flex;"><span>clusters:
-</span></span><span style="display:flex;"><span>- cluster:
-</span></span><span style="display:flex;"><span>    certificate-authority: /home/anitvam/.minikube/ca.crt
-</span></span><span style="display:flex;"><span>    extensions:
-</span></span><span style="display:flex;"><span>    - extension:
-</span></span><span style="display:flex;"><span>        last-update: Mon, <span style="color:#00d;font-weight:bold">18</span> Dec <span style="color:#00d;font-weight:bold">2023</span> 12:59:17 CET
-</span></span><span style="display:flex;"><span>        provider: minikube.sigs.k8s.io
-</span></span><span style="display:flex;"><span>        version: v1.32.0
-</span></span><span style="display:flex;"><span>      name: cluster_info
-</span></span><span style="display:flex;"><span>    server: https://192.168.59.101:8443
-</span></span><span style="display:flex;"><span>  name: minikube
-</span></span><span style="display:flex;"><span>contexts:
-</span></span><span style="display:flex;"><span>- context:
-</span></span><span style="display:flex;"><span>    cluster: minikube
-</span></span><span style="display:flex;"><span>    extensions:
-</span></span><span style="display:flex;"><span>    - extension:
-</span></span><span style="display:flex;"><span>        last-update: Mon, <span style="color:#00d;font-weight:bold">18</span> Dec <span style="color:#00d;font-weight:bold">2023</span> 12:59:17 CET
-</span></span><span style="display:flex;"><span>        provider: minikube.sigs.k8s.io
-</span></span><span style="display:flex;"><span>        version: v1.32.0
-</span></span><span style="display:flex;"><span>      name: context_info
-</span></span><span style="display:flex;"><span>    namespace: default
-</span></span><span style="display:flex;"><span>    user: minikube
-</span></span><span style="display:flex;"><span>  name: minikube
-</span></span><span style="display:flex;"><span>current-context: minikube
-</span></span><span style="display:flex;"><span>kind: Config
-</span></span><span style="display:flex;"><span>preferences: {}
-</span></span><span style="display:flex;"><span>users:
-</span></span><span style="display:flex;"><span>- name: minikube
-</span></span><span style="display:flex;"><span>  user:
-</span></span><span style="display:flex;"><span>    client-certificate: /home/anitvam/.minikube/profiles/minikube/client.crt
-</span></span><span style="display:flex;"><span>    client-key: /home/anitvam/.minikube/profiles/minikube/client.key
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;tab-size:4;-webkit-text-size-adjust:none"><code class="nohighlight" data-noescape=""><span style="display:flex"><span>$ kubectl config view
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span>apiVersion: v1
+</span></span><span style="display:flex"><span>clusters:
+</span></span><span style="display:flex"><span>- cluster:
+</span></span><span style="display:flex"><span>    certificate-authority: /home/anitvam/.minikube/ca.crt
+</span></span><span style="display:flex"><span>    extensions:
+</span></span><span style="display:flex"><span>    - extension:
+</span></span><span style="display:flex"><span>        last-update: Mon, <span style="color:#00d;font-weight:bold">18</span> Dec <span style="color:#00d;font-weight:bold">2023</span> 12:59:17 CET
+</span></span><span style="display:flex"><span>        provider: minikube.sigs.k8s.io
+</span></span><span style="display:flex"><span>        version: v1.32.0
+</span></span><span style="display:flex"><span>      name: cluster_info
+</span></span><span style="display:flex"><span>    server: https://192.168.59.101:8443
+</span></span><span style="display:flex"><span>  name: minikube
+</span></span><span style="display:flex"><span>contexts:
+</span></span><span style="display:flex"><span>- context:
+</span></span><span style="display:flex"><span>    cluster: minikube
+</span></span><span style="display:flex"><span>    extensions:
+</span></span><span style="display:flex"><span>    - extension:
+</span></span><span style="display:flex"><span>        last-update: Mon, <span style="color:#00d;font-weight:bold">18</span> Dec <span style="color:#00d;font-weight:bold">2023</span> 12:59:17 CET
+</span></span><span style="display:flex"><span>        provider: minikube.sigs.k8s.io
+</span></span><span style="display:flex"><span>        version: v1.32.0
+</span></span><span style="display:flex"><span>      name: context_info
+</span></span><span style="display:flex"><span>    namespace: default
+</span></span><span style="display:flex"><span>    user: minikube
+</span></span><span style="display:flex"><span>  name: minikube
+</span></span><span style="display:flex"><span>current-context: minikube
+</span></span><span style="display:flex"><span>kind: Config
+</span></span><span style="display:flex"><span>preferences: {}
+</span></span><span style="display:flex"><span>users:
+</span></span><span style="display:flex"><span>- name: minikube
+</span></span><span style="display:flex"><span>  user:
+</span></span><span style="display:flex"><span>    client-certificate: /home/anitvam/.minikube/profiles/minikube/client.crt
+</span></span><span style="display:flex"><span>    client-key: /home/anitvam/.minikube/profiles/minikube/client.key
 </span></span></code></pre></div></div>
 </section><section>
 <h2 id="kubectl-config-available-clusters">Kubectl config: available clusters</h2>
 <div class="custom">
-<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="nohighlight" data-noescape=""><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">apiVersion</span>:<span style="color:#bbb"> </span>v1<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">clusters</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span>- <span style="color:#b06;font-weight:bold">cluster</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">certificate-authority</span>:<span style="color:#bbb"> </span>/home/anitvam/.minikube/ca.crt<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">extensions</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span>- <span style="color:#b06;font-weight:bold">extension</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">last-update</span>:<span style="color:#bbb"> </span>Mon, 18 Dec 2023 12:59:17 CET<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">provider</span>:<span style="color:#bbb"> </span>minikube.sigs.k8s.io<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">version</span>:<span style="color:#bbb"> </span>v1.32.0<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>cluster_info<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">server</span>:<span style="color:#bbb"> </span>https://192.168.59.101:8443<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>minikube<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">contexts</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span>- <span style="color:#b06;font-weight:bold">context</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">cluster</span>:<span style="color:#bbb"> </span>minikube<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">extensions</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span>- <span style="color:#b06;font-weight:bold">extension</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">last-update</span>:<span style="color:#bbb"> </span>Mon, 18 Dec 2023 12:59:17 CET<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">provider</span>:<span style="color:#bbb"> </span>minikube.sigs.k8s.io<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">version</span>:<span style="color:#bbb"> </span>v1.32.0<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>context_info<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">namespace</span>:<span style="color:#bbb"> </span>default<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">user</span>:<span style="color:#bbb"> </span>minikube<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>minikube<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">current-context</span>:<span style="color:#bbb"> </span>minikube<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">kind</span>:<span style="color:#bbb"> </span>Config<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">preferences</span>:<span style="color:#bbb"> </span>{}<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">users</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span>- <span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>minikube<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">user</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">client-certificate</span>:<span style="color:#bbb"> </span>/home/anitvam/.minikube/profiles/minikube/client.crt<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">client-key</span>:<span style="color:#bbb"> </span>/home/anitvam/.minikube/profiles/minikube/client.key<span style="color:#bbb">
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;tab-size:4;-webkit-text-size-adjust:none"><code class="nohighlight" data-noescape=""><span style="display:flex"><span><span style="color:#b06;font-weight:bold">apiVersion</span>:<span style="color:#bbb"> </span>v1<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">clusters</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span>- <span style="color:#b06;font-weight:bold">cluster</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">certificate-authority</span>:<span style="color:#bbb"> </span>/home/anitvam/.minikube/ca.crt<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">extensions</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span>- <span style="color:#b06;font-weight:bold">extension</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">last-update</span>:<span style="color:#bbb"> </span>Mon, 18 Dec 2023 12:59:17 CET<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">provider</span>:<span style="color:#bbb"> </span>minikube.sigs.k8s.io<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">version</span>:<span style="color:#bbb"> </span>v1.32.0<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>cluster_info<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">server</span>:<span style="color:#bbb"> </span>https://192.168.59.101:8443<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>minikube<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">contexts</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span>- <span style="color:#b06;font-weight:bold">context</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">cluster</span>:<span style="color:#bbb"> </span>minikube<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">extensions</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span>- <span style="color:#b06;font-weight:bold">extension</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">last-update</span>:<span style="color:#bbb"> </span>Mon, 18 Dec 2023 12:59:17 CET<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">provider</span>:<span style="color:#bbb"> </span>minikube.sigs.k8s.io<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">version</span>:<span style="color:#bbb"> </span>v1.32.0<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>context_info<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">namespace</span>:<span style="color:#bbb"> </span>default<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">user</span>:<span style="color:#bbb"> </span>minikube<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>minikube<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">current-context</span>:<span style="color:#bbb"> </span>minikube<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">kind</span>:<span style="color:#bbb"> </span>Config<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">preferences</span>:<span style="color:#bbb"> </span>{}<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">users</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span>- <span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>minikube<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">user</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">client-certificate</span>:<span style="color:#bbb"> </span>/home/anitvam/.minikube/profiles/minikube/client.crt<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">client-key</span>:<span style="color:#bbb"> </span>/home/anitvam/.minikube/profiles/minikube/client.key<span style="color:#bbb">
 </span></span></span></code></pre></div></div>
 <div class="overlay">
    <div class="config-cluster"></div>
@@ -963,38 +963,38 @@ The output is something like this:
 </section><section>
 <h2 id="kubectl-config-user-certificates">Kubectl config: user certificates</h2>
 <div class="custom">
-<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="nohighlight" data-noescape=""><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">apiVersion</span>:<span style="color:#bbb"> </span>v1<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">clusters</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span>- <span style="color:#b06;font-weight:bold">cluster</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">certificate-authority</span>:<span style="color:#bbb"> </span>/home/anitvam/.minikube/ca.crt<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">extensions</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span>- <span style="color:#b06;font-weight:bold">extension</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">last-update</span>:<span style="color:#bbb"> </span>Mon, 18 Dec 2023 12:59:17 CET<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">provider</span>:<span style="color:#bbb"> </span>minikube.sigs.k8s.io<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">version</span>:<span style="color:#bbb"> </span>v1.32.0<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>cluster_info<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">server</span>:<span style="color:#bbb"> </span>https://192.168.59.101:8443<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>minikube<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">contexts</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span>- <span style="color:#b06;font-weight:bold">context</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">cluster</span>:<span style="color:#bbb"> </span>minikube<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">extensions</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span>- <span style="color:#b06;font-weight:bold">extension</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">last-update</span>:<span style="color:#bbb"> </span>Mon, 18 Dec 2023 12:59:17 CET<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">provider</span>:<span style="color:#bbb"> </span>minikube.sigs.k8s.io<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">version</span>:<span style="color:#bbb"> </span>v1.32.0<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>context_info<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">namespace</span>:<span style="color:#bbb"> </span>default<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">user</span>:<span style="color:#bbb"> </span>minikube<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>minikube<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">current-context</span>:<span style="color:#bbb"> </span>minikube<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">kind</span>:<span style="color:#bbb"> </span>Config<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">preferences</span>:<span style="color:#bbb"> </span>{}<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">users</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span>- <span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>minikube<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">user</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">client-certificate</span>:<span style="color:#bbb"> </span>/home/anitvam/.minikube/profiles/minikube/client.crt<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">client-key</span>:<span style="color:#bbb"> </span>/home/anitvam/.minikube/profiles/minikube/client.key<span style="color:#bbb">
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;tab-size:4;-webkit-text-size-adjust:none"><code class="nohighlight" data-noescape=""><span style="display:flex"><span><span style="color:#b06;font-weight:bold">apiVersion</span>:<span style="color:#bbb"> </span>v1<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">clusters</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span>- <span style="color:#b06;font-weight:bold">cluster</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">certificate-authority</span>:<span style="color:#bbb"> </span>/home/anitvam/.minikube/ca.crt<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">extensions</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span>- <span style="color:#b06;font-weight:bold">extension</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">last-update</span>:<span style="color:#bbb"> </span>Mon, 18 Dec 2023 12:59:17 CET<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">provider</span>:<span style="color:#bbb"> </span>minikube.sigs.k8s.io<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">version</span>:<span style="color:#bbb"> </span>v1.32.0<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>cluster_info<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">server</span>:<span style="color:#bbb"> </span>https://192.168.59.101:8443<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>minikube<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">contexts</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span>- <span style="color:#b06;font-weight:bold">context</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">cluster</span>:<span style="color:#bbb"> </span>minikube<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">extensions</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span>- <span style="color:#b06;font-weight:bold">extension</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">last-update</span>:<span style="color:#bbb"> </span>Mon, 18 Dec 2023 12:59:17 CET<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">provider</span>:<span style="color:#bbb"> </span>minikube.sigs.k8s.io<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">version</span>:<span style="color:#bbb"> </span>v1.32.0<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>context_info<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">namespace</span>:<span style="color:#bbb"> </span>default<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">user</span>:<span style="color:#bbb"> </span>minikube<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>minikube<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">current-context</span>:<span style="color:#bbb"> </span>minikube<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">kind</span>:<span style="color:#bbb"> </span>Config<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">preferences</span>:<span style="color:#bbb"> </span>{}<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">users</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span>- <span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>minikube<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">user</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">client-certificate</span>:<span style="color:#bbb"> </span>/home/anitvam/.minikube/profiles/minikube/client.crt<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">client-key</span>:<span style="color:#bbb"> </span>/home/anitvam/.minikube/profiles/minikube/client.key<span style="color:#bbb">
 </span></span></span></code></pre></div></div>
 <div class="overlay">
    <div class="config-user"></div>
@@ -1011,38 +1011,38 @@ The output is something like this:
 </li>
 </ul>
 <div class="custom">
-<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="nohighlight" data-noescape=""><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">apiVersion</span>:<span style="color:#bbb"> </span>v1<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">clusters</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span>- <span style="color:#b06;font-weight:bold">cluster</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">certificate-authority</span>:<span style="color:#bbb"> </span>/home/anitvam/.minikube/ca.crt<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">extensions</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span>- <span style="color:#b06;font-weight:bold">extension</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">last-update</span>:<span style="color:#bbb"> </span>Mon, 18 Dec 2023 12:59:17 CET<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">provider</span>:<span style="color:#bbb"> </span>minikube.sigs.k8s.io<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">version</span>:<span style="color:#bbb"> </span>v1.32.0<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>cluster_info<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">server</span>:<span style="color:#bbb"> </span>https://192.168.59.101:8443<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>minikube<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">contexts</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span>- <span style="color:#b06;font-weight:bold">context</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">cluster</span>:<span style="color:#bbb"> </span>minikube<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">extensions</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span>- <span style="color:#b06;font-weight:bold">extension</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">last-update</span>:<span style="color:#bbb"> </span>Mon, 18 Dec 2023 12:59:17 CET<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">provider</span>:<span style="color:#bbb"> </span>minikube.sigs.k8s.io<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">version</span>:<span style="color:#bbb"> </span>v1.32.0<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>context_info<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">namespace</span>:<span style="color:#bbb"> </span>default<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">user</span>:<span style="color:#bbb"> </span>minikube<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>minikube<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">current-context</span>:<span style="color:#bbb"> </span>minikube<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">kind</span>:<span style="color:#bbb"> </span>Config<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">preferences</span>:<span style="color:#bbb"> </span>{}<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">users</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span>- <span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>minikube<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">user</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">client-certificate</span>:<span style="color:#bbb"> </span>/home/anitvam/.minikube/profiles/minikube/client.crt<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">client-key</span>:<span style="color:#bbb"> </span>/home/anitvam/.minikube/profiles/minikube/client.key<span style="color:#bbb">
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;tab-size:4;-webkit-text-size-adjust:none"><code class="nohighlight" data-noescape=""><span style="display:flex"><span><span style="color:#b06;font-weight:bold">apiVersion</span>:<span style="color:#bbb"> </span>v1<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">clusters</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span>- <span style="color:#b06;font-weight:bold">cluster</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">certificate-authority</span>:<span style="color:#bbb"> </span>/home/anitvam/.minikube/ca.crt<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">extensions</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span>- <span style="color:#b06;font-weight:bold">extension</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">last-update</span>:<span style="color:#bbb"> </span>Mon, 18 Dec 2023 12:59:17 CET<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">provider</span>:<span style="color:#bbb"> </span>minikube.sigs.k8s.io<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">version</span>:<span style="color:#bbb"> </span>v1.32.0<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>cluster_info<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">server</span>:<span style="color:#bbb"> </span>https://192.168.59.101:8443<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>minikube<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">contexts</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span>- <span style="color:#b06;font-weight:bold">context</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">cluster</span>:<span style="color:#bbb"> </span>minikube<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">extensions</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span>- <span style="color:#b06;font-weight:bold">extension</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">last-update</span>:<span style="color:#bbb"> </span>Mon, 18 Dec 2023 12:59:17 CET<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">provider</span>:<span style="color:#bbb"> </span>minikube.sigs.k8s.io<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">version</span>:<span style="color:#bbb"> </span>v1.32.0<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>context_info<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">namespace</span>:<span style="color:#bbb"> </span>default<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">user</span>:<span style="color:#bbb"> </span>minikube<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>minikube<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">current-context</span>:<span style="color:#bbb"> </span>minikube<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">kind</span>:<span style="color:#bbb"> </span>Config<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">preferences</span>:<span style="color:#bbb"> </span>{}<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">users</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span>- <span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>minikube<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">user</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">client-certificate</span>:<span style="color:#bbb"> </span>/home/anitvam/.minikube/profiles/minikube/client.crt<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">client-key</span>:<span style="color:#bbb"> </span>/home/anitvam/.minikube/profiles/minikube/client.key<span style="color:#bbb">
 </span></span></span></code></pre></div></div>
 <div class="overlay">
    <div class="config-context"></div>
@@ -1079,46 +1079,46 @@ Two objects: A <code>Deployment</code> and a <code>Service</code>
 
 <div class="col  ">
     <div class="custom">
-<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="nohighlight" data-noescape=""><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">apiVersion</span>:<span style="color:#bbb"> </span>apps/v1<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">kind</span>:<span style="color:#bbb"> </span>Deployment<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">metadata</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>php-apache<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">spec</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">selector</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">matchLabels</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">run</span>:<span style="color:#bbb"> </span>php-apache<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">template</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">metadata</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">labels</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">run</span>:<span style="color:#bbb"> </span>php-apache<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">spec</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">containers</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span>- <span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>php-apache<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">image</span>:<span style="color:#bbb"> </span>registry.k8s.io/hpa-example<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">ports</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span>- <span style="color:#b06;font-weight:bold">containerPort</span>:<span style="color:#bbb"> </span><span style="color:#00d;font-weight:bold">80</span><span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">resources</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">limits</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">            </span><span style="color:#b06;font-weight:bold">cpu</span>:<span style="color:#bbb"> </span>500m<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">requests</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">            </span><span style="color:#b06;font-weight:bold">cpu</span>:<span style="color:#bbb"> </span>200m<span style="color:#bbb">
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;tab-size:4;-webkit-text-size-adjust:none"><code class="nohighlight" data-noescape=""><span style="display:flex"><span><span style="color:#b06;font-weight:bold">apiVersion</span>:<span style="color:#bbb"> </span>apps/v1<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">kind</span>:<span style="color:#bbb"> </span>Deployment<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">metadata</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>php-apache<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">spec</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">selector</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">matchLabels</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">run</span>:<span style="color:#bbb"> </span>php-apache<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">template</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">metadata</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">labels</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">run</span>:<span style="color:#bbb"> </span>php-apache<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">spec</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span><span style="color:#b06;font-weight:bold">containers</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">      </span>- <span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>php-apache<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">image</span>:<span style="color:#bbb"> </span>registry.k8s.io/hpa-example<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">ports</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span>- <span style="color:#b06;font-weight:bold">containerPort</span>:<span style="color:#bbb"> </span><span style="color:#00d;font-weight:bold">80</span><span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">        </span><span style="color:#b06;font-weight:bold">resources</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">limits</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">            </span><span style="color:#b06;font-weight:bold">cpu</span>:<span style="color:#bbb"> </span>500m<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">          </span><span style="color:#b06;font-weight:bold">requests</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">            </span><span style="color:#b06;font-weight:bold">cpu</span>:<span style="color:#bbb"> </span>200m<span style="color:#bbb">
 </span></span></span></code></pre></div></div>
 
 </div>
 
 <div class="col  ">
     <div class="custom">
-<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="nohighlight" data-noescape=""><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">apiVersion</span>:<span style="color:#bbb"> </span>v1<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">kind</span>:<span style="color:#bbb"> </span>Service<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">metadata</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>php-apache<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">labels</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">run</span>:<span style="color:#bbb"> </span>php-apache<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">spec</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">ports</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span>- <span style="color:#b06;font-weight:bold">port</span>:<span style="color:#bbb"> </span><span style="color:#00d;font-weight:bold">80</span><span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">selector</span>:<span style="color:#bbb">
-</span></span></span><span style="display:flex;"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">run</span>:<span style="color:#bbb"> </span>php-apache<span style="color:#bbb">
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;tab-size:4;-webkit-text-size-adjust:none"><code class="nohighlight" data-noescape=""><span style="display:flex"><span><span style="color:#b06;font-weight:bold">apiVersion</span>:<span style="color:#bbb"> </span>v1<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">kind</span>:<span style="color:#bbb"> </span>Service<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">metadata</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">name</span>:<span style="color:#bbb"> </span>php-apache<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">labels</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">run</span>:<span style="color:#bbb"> </span>php-apache<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#b06;font-weight:bold">spec</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">ports</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">  </span>- <span style="color:#b06;font-weight:bold">port</span>:<span style="color:#bbb"> </span><span style="color:#00d;font-weight:bold">80</span><span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">selector</span>:<span style="color:#bbb">
+</span></span></span><span style="display:flex"><span><span style="color:#bbb">    </span><span style="color:#b06;font-weight:bold">run</span>:<span style="color:#bbb"> </span>php-apache<span style="color:#bbb">
 </span></span></span></code></pre></div></div>
 
 </div>
@@ -1132,7 +1132,7 @@ Two objects: A <code>Deployment</code> and a <code>Service</code>
 They can both be deployed using the <code>kubectl apply -f &lt;file&gt;</code> command.
 </div>
 <div class="custom">
-<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="nohighlight" data-noescape=""><span style="display:flex;"><span>kubectl apply -f https://k8s.io/examples/application/php-apache.yaml
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;tab-size:4;-webkit-text-size-adjust:none"><code class="nohighlight" data-noescape=""><span style="display:flex"><span>kubectl apply -f https://k8s.io/examples/application/php-apache.yaml
 </span></span></code></pre></div></div>
 
 </span>
@@ -1143,7 +1143,7 @@ They can both be deployed using the <code>kubectl apply -f &lt;file&gt;</code> c
 We need to create a <code>Horizontal Pod Autoscaler</code>
 </div>
 <div class="custom">
-<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="nohighlight" data-noescape=""><span style="display:flex;"><span>kubectl autoscale deployment php-apache --cpu-percent=<span style="color:#00d;font-weight:bold">50</span> --min=<span style="color:#00d;font-weight:bold">1</span> --max=<span style="color:#00d;font-weight:bold">10</span>
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;tab-size:4;-webkit-text-size-adjust:none"><code class="nohighlight" data-noescape=""><span style="display:flex"><span>kubectl autoscale deployment php-apache --cpu-percent=<span style="color:#00d;font-weight:bold">50</span> --min=<span style="color:#00d;font-weight:bold">1</span> --max=<span style="color:#00d;font-weight:bold">10</span>
 </span></span></code></pre></div></div>
 <br>
 <div class="center">
@@ -1158,7 +1158,7 @@ The minimum number of replicas that can be deployed is <em>1</em>, and the maxim
 <li><code>kubectl run</code> lets you create a Pod on the fly</li>
 </ul>
 <div class="custom">
-<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="nohighlight" data-noescape=""><span style="display:flex;"><span>kubectl run -it load-generator --rm --image=busybox:latest -- /bin/sh -c <span style="color:#d20;background-color:#fff0f0">"while sleep 0.01; do wget -q -O - http://php-apache; done"</span>
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;tab-size:4;-webkit-text-size-adjust:none"><code class="nohighlight" data-noescape=""><span style="display:flex"><span>kubectl run -it load-generator --rm --image=busybox:latest -- /bin/sh -c <span style="color:#d20;background-color:#fff0f0">"while sleep 0.01; do wget -q -O - http://php-apache; done"</span>
 </span></span></code></pre></div></div>
 <br>
 <br>
@@ -1173,23 +1173,23 @@ What we get (waiting a few minutes) is something like this:
 </div>
 <br>
 <div class="custom">
-<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="nohighlight" data-noescape=""><span style="display:flex;"><span>$ kubectl get hpa php-apache --watch  
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span>NAME         REFERENCE               TARGETS    MINPODS   MAXPODS   REPLICAS   AGE
-</span></span><span style="display:flex;"><span>php-apache   Deployment/php-apache   0%/50%     <span style="color:#00d;font-weight:bold">1</span>         <span style="color:#00d;font-weight:bold">10</span>        <span style="color:#00d;font-weight:bold">1</span>          10m
-</span></span><span style="display:flex;"><span>php-apache   Deployment/php-apache   129%/50%   <span style="color:#00d;font-weight:bold">1</span>         <span style="color:#00d;font-weight:bold">10</span>        <span style="color:#00d;font-weight:bold">1</span>          11m     
-</span></span><span style="display:flex;"><span>php-apache   Deployment/php-apache   129%/50%   <span style="color:#00d;font-weight:bold">1</span>         <span style="color:#00d;font-weight:bold">10</span>        <span style="color:#00d;font-weight:bold">3</span>          11m
-</span></span><span style="display:flex;"><span>php-apache   Deployment/php-apache   138%/50%   <span style="color:#00d;font-weight:bold">1</span>         <span style="color:#00d;font-weight:bold">10</span>        <span style="color:#00d;font-weight:bold">3</span>          12m
-</span></span><span style="display:flex;"><span>php-apache   Deployment/php-apache   85%/50%    <span style="color:#00d;font-weight:bold">1</span>         <span style="color:#00d;font-weight:bold">10</span>        <span style="color:#00d;font-weight:bold">3</span>          13m
-</span></span><span style="display:flex;"><span>php-apache   Deployment/php-apache   85%/50%    <span style="color:#00d;font-weight:bold">1</span>         <span style="color:#00d;font-weight:bold">10</span>        <span style="color:#00d;font-weight:bold">6</span>          13m
-</span></span><span style="display:flex;"><span>php-apache   Deployment/php-apache   65%/50%    <span style="color:#00d;font-weight:bold">1</span>         <span style="color:#00d;font-weight:bold">10</span>        <span style="color:#00d;font-weight:bold">6</span>          14m
-</span></span><span style="display:flex;"><span>php-apache   Deployment/php-apache   51%/50%    <span style="color:#00d;font-weight:bold">1</span>         <span style="color:#00d;font-weight:bold">10</span>        <span style="color:#00d;font-weight:bold">6</span>          15m
-</span></span><span style="display:flex;"><span>php-apache   Deployment/php-apache   11%/50%    <span style="color:#00d;font-weight:bold">1</span>         <span style="color:#00d;font-weight:bold">10</span>        <span style="color:#00d;font-weight:bold">6</span>          16m
-</span></span><span style="display:flex;"><span>php-apache   Deployment/php-apache   0%/50%     <span style="color:#00d;font-weight:bold">1</span>         <span style="color:#00d;font-weight:bold">10</span>        <span style="color:#00d;font-weight:bold">6</span>          17m
-</span></span><span style="display:flex;"><span>php-apache   Deployment/php-apache   0%/50%     <span style="color:#00d;font-weight:bold">1</span>         <span style="color:#00d;font-weight:bold">10</span>        <span style="color:#00d;font-weight:bold">6</span>          20m
-</span></span><span style="display:flex;"><span>php-apache   Deployment/php-apache   0%/50%     <span style="color:#00d;font-weight:bold">1</span>         <span style="color:#00d;font-weight:bold">10</span>        <span style="color:#00d;font-weight:bold">2</span>          21m
-</span></span><span style="display:flex;"><span>php-apache   Deployment/php-apache   0%/50%     <span style="color:#00d;font-weight:bold">1</span>         <span style="color:#00d;font-weight:bold">10</span>        <span style="color:#00d;font-weight:bold">2</span>          21m
-</span></span><span style="display:flex;"><span>php-apache   Deployment/php-apache   0%/50%     <span style="color:#00d;font-weight:bold">1</span>         <span style="color:#00d;font-weight:bold">10</span>        <span style="color:#00d;font-weight:bold">1</span>          22m
+<div class="highlight"><pre tabindex="0" style="background-color:#fff;tab-size:4;-webkit-text-size-adjust:none"><code class="nohighlight" data-noescape=""><span style="display:flex"><span>$ kubectl get hpa php-apache --watch  
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span>NAME         REFERENCE               TARGETS    MINPODS   MAXPODS   REPLICAS   AGE
+</span></span><span style="display:flex"><span>php-apache   Deployment/php-apache   0%/50%     <span style="color:#00d;font-weight:bold">1</span>         <span style="color:#00d;font-weight:bold">10</span>        <span style="color:#00d;font-weight:bold">1</span>          10m
+</span></span><span style="display:flex"><span>php-apache   Deployment/php-apache   129%/50%   <span style="color:#00d;font-weight:bold">1</span>         <span style="color:#00d;font-weight:bold">10</span>        <span style="color:#00d;font-weight:bold">1</span>          11m     
+</span></span><span style="display:flex"><span>php-apache   Deployment/php-apache   129%/50%   <span style="color:#00d;font-weight:bold">1</span>         <span style="color:#00d;font-weight:bold">10</span>        <span style="color:#00d;font-weight:bold">3</span>          11m
+</span></span><span style="display:flex"><span>php-apache   Deployment/php-apache   138%/50%   <span style="color:#00d;font-weight:bold">1</span>         <span style="color:#00d;font-weight:bold">10</span>        <span style="color:#00d;font-weight:bold">3</span>          12m
+</span></span><span style="display:flex"><span>php-apache   Deployment/php-apache   85%/50%    <span style="color:#00d;font-weight:bold">1</span>         <span style="color:#00d;font-weight:bold">10</span>        <span style="color:#00d;font-weight:bold">3</span>          13m
+</span></span><span style="display:flex"><span>php-apache   Deployment/php-apache   85%/50%    <span style="color:#00d;font-weight:bold">1</span>         <span style="color:#00d;font-weight:bold">10</span>        <span style="color:#00d;font-weight:bold">6</span>          13m
+</span></span><span style="display:flex"><span>php-apache   Deployment/php-apache   65%/50%    <span style="color:#00d;font-weight:bold">1</span>         <span style="color:#00d;font-weight:bold">10</span>        <span style="color:#00d;font-weight:bold">6</span>          14m
+</span></span><span style="display:flex"><span>php-apache   Deployment/php-apache   51%/50%    <span style="color:#00d;font-weight:bold">1</span>         <span style="color:#00d;font-weight:bold">10</span>        <span style="color:#00d;font-weight:bold">6</span>          15m
+</span></span><span style="display:flex"><span>php-apache   Deployment/php-apache   11%/50%    <span style="color:#00d;font-weight:bold">1</span>         <span style="color:#00d;font-weight:bold">10</span>        <span style="color:#00d;font-weight:bold">6</span>          16m
+</span></span><span style="display:flex"><span>php-apache   Deployment/php-apache   0%/50%     <span style="color:#00d;font-weight:bold">1</span>         <span style="color:#00d;font-weight:bold">10</span>        <span style="color:#00d;font-weight:bold">6</span>          17m
+</span></span><span style="display:flex"><span>php-apache   Deployment/php-apache   0%/50%     <span style="color:#00d;font-weight:bold">1</span>         <span style="color:#00d;font-weight:bold">10</span>        <span style="color:#00d;font-weight:bold">6</span>          20m
+</span></span><span style="display:flex"><span>php-apache   Deployment/php-apache   0%/50%     <span style="color:#00d;font-weight:bold">1</span>         <span style="color:#00d;font-weight:bold">10</span>        <span style="color:#00d;font-weight:bold">2</span>          21m
+</span></span><span style="display:flex"><span>php-apache   Deployment/php-apache   0%/50%     <span style="color:#00d;font-weight:bold">1</span>         <span style="color:#00d;font-weight:bold">10</span>        <span style="color:#00d;font-weight:bold">2</span>          21m
+</span></span><span style="display:flex"><span>php-apache   Deployment/php-apache   0%/50%     <span style="color:#00d;font-weight:bold">1</span>         <span style="color:#00d;font-weight:bold">10</span>        <span style="color:#00d;font-weight:bold">1</span>          22m
 </span></span></code></pre></div></div>
 </section><section>
 </section>
