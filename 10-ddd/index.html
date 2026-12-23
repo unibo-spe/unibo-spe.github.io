@@ -7,7 +7,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"><link rel="stylesheet" href="/reveal-js/dist/reset.css">
 <link rel="stylesheet" href="/reveal-js/dist/reveal.css">
-  <link rel="stylesheet" href="/css/custom-theme.min.d6668e254696494494243cdc32c80c1ff1d921c94383b51f24c771fdb2f531f6.css" id="theme"><link rel="stylesheet" href="/highlight-js/default.min.css">
+  <link rel="stylesheet" href="/css/custom-theme.min.54b62b3f23c7f4ad6d2615cdd73a9b89da90f8210387a6b35cd7b5d1022f7f09.css" id="theme"><link rel="stylesheet" href="/highlight-js/default.min.css">
 <link rel="stylesheet" href="https://raw.githubusercontent.com/DanySK/css-blur-animation/master/blur.css">
 <link href="https://fonts.googleapis.com/css?family=Roboto Mono" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css?family=Oxygen Mono" rel="stylesheet">
@@ -42,8 +42,8 @@
 <h3 id="giovanni-ciatto--giovanniciattouniboit"><a href="mailto:giovanni.ciatto@unibo.it">Giovanni Ciatto — <code>giovanni.ciatto@unibo.it</code></a></h3>
 <br>
 <p>Compiled on: 2026-12-23
- — <a href="?print-pdf&amp;pdfSeparateFragments=false"><i class="fa fa-print" aria-hidden="true"></i> printable version</a></p>
-<p><a href=".."><i class="fa fa-undo" aria-hidden="true"></i> back</a></p>
+ — <a href="/?print-pdf&amp;pdfSeparateFragments=false"><i class="fa fa-print" aria-hidden="true"></i> printable version</a></p>
+<p><a href="/"><i class="fa fa-undo" aria-hidden="true"></i> back</a></p>
 </section><section>
 <h2 id="lecture-goals">Lecture goals</h2>
 <ul>
@@ -56,13 +56,13 @@
 </section><section>
 <h2 id="outline">Outline</h2>
 <ol>
-<li><a href="#/motivation">Motivation</a>: <em>why a structured design process</em></li>
-<li><a href="#/notions">Main notions</a>: <em>domain, subdomains, bounded contexts, model, ubiquitous language</em></li>
-<li><a href="#/building-blocks">Building blocks</a>: <em>entities, value objects, aggregates, repositories, services, domain events, factories, dependency injection</em></li>
-<li><a href="#/strategic-design">Strategic design</a>: <em>bounded contexts, context maps, integration patterns</em></li>
-<li><a href="#/architecture">Layered architecture</a>: <em>layers, ports &amp; adapters, modules</em></li>
-<li><a href="#/advanced">Event sourcing and CQRS</a>: <em>storing changes, segregating reads and writes</em></li>
-<li><a href="#/exercises">Exercises</a></li>
+<li><a href="/10-ddd/#/motivation">Motivation</a>: <em>why a structured design process</em></li>
+<li><a href="/10-ddd/#/notions">Main notions</a>: <em>domain, subdomains, bounded contexts, model, ubiquitous language</em></li>
+<li><a href="/10-ddd/#/building-blocks">Building blocks</a>: <em>entities, value objects, aggregates, repositories, services, domain events, factories, dependency injection</em></li>
+<li><a href="/10-ddd/#/strategic-design">Strategic design</a>: <em>bounded contexts, context maps, integration patterns</em></li>
+<li><a href="/10-ddd/#/architecture">Layered architecture</a>: <em>layers, ports &amp; adapters, modules</em></li>
+<li><a href="/10-ddd/#/advanced">Event sourcing and CQRS</a>: <em>storing changes, segregating reads and writes</em></li>
+<li><a href="/10-ddd/#/exercises">Exercises</a></li>
 </ol>
 <br>
 <blockquote>
@@ -95,10 +95,10 @@
 </blockquote>
 </section><section>
 <h2 id="the-domain-as-the-criterion">The domain as the criterion</h2>
-<p><img src="./domain-as-criterion.svg" alt="Left, facts stated by domain experts; right, the design choice each fact suggests, with the part of the lecture discussing it. A placed order must never change suggests immutable value objects (building blocks). Every price change must be traceable for years suggests event sourcing. Payment and shipping are run by different teams and change at different paces suggests separate bounded contexts (strategic design). The catalogue is browsed all day but updated once a week suggests segregating reads from writes (CQRS). We may switch payment provider next year suggests ports and adapters and dependency injection. Crossed out as non-criteria: it’s trendy, I already know it, the last project used it, the framework wants it so"></p>
+<p><img src="/10-ddd/domain-as-criterion.svg" alt="Left, facts stated by domain experts; right, the design choice each fact suggests, with the part of the lecture discussing it. A placed order must never change suggests immutable value objects (building blocks). Every price change must be traceable for years suggests event sourcing. Payment and shipping are run by different teams and change at different paces suggests separate bounded contexts (strategic design). The catalogue is browsed all day but updated once a week suggests segregating reads from writes (CQRS). We may switch payment provider next year suggests ports and adapters and dependency injection. Crossed out as non-criteria: it’s trendy, I already know it, the last project used it, the framework wants it so"></p>
 </section><section>
 <h2 id="recommended-workflow">Recommended workflow</h2>
-<p><img src="./workflow.svg" alt="A linear workflow: the problem is turned into a model via analysis, the model into an architecture via design, and the architecture into a solution via implementation; the model and the steps leading to and from it are highlighted"></p>
+<p><img src="/10-ddd/workflow.svg" alt="A linear workflow: the problem is turned into a model via analysis, the model into an architecture via design, and the architecture into a solution via implementation; the model and the steps leading to and from it are highlighted"></p>
 <ul>
 <li>yet, <strong>how to derive the model</strong>?</li>
 </ul>
@@ -175,7 +175,7 @@
 </ul>
 </section><section>
 <h2 id="what-is-the-domain-example">What is the domain? (example)</h2>
-<p><img src="./university-domain.svg" alt="A university domain made of five contexts, each with its own expert and its own words: teaching (course coordinator), student office (secretary), human resources (HR officer), research (research office), facilities (facilities manager). Some words recur with different meanings: a student takes classes and exams in teaching, but is someone enrolled who pays fees in the student office; a course is a subject taught yearly in teaching, but a degree programme in the student office; a professor teaches courses in teaching, is an employee with a contract in HR, and a principal investigator in research"></p>
+<p><img src="/10-ddd/university-domain.svg" alt="A university domain made of five contexts, each with its own expert and its own words: teaching (course coordinator), student office (secretary), human resources (HR officer), research (research office), facilities (facilities manager). Some words recur with different meanings: a student takes classes and exams in teaching, but is someone enrolled who pays fees in the student office; a course is a subject taught yearly in teaching, but a degree programme in the student office; a professor teaches courses in teaching, is an employee with a contract in HR, and a principal investigator in research"></p>
 </section><section>
 <h2 id="ddd-philosophy-pt-1">DDD Philosophy (pt. 1)</h2>
 <ul>
@@ -254,7 +254,7 @@
 </ul>
 </section><section>
 <h2 id="overview-of-main-notions-picture">Overview of main notions (picture)</h2>
-<p><img src="./notions-overview.svg" alt="Problem space: an e-commerce domain split into payment (generic), offer (core), customer (supporting), and shipping (supporting) subdomains. Solution space: each subdomain is realised, ideally one-to-one, by a bounded context, which contains its own model and its own ubiquitous language"></p>
+<p><img src="/10-ddd/notions-overview.svg" alt="Problem space: an e-commerce domain split into payment (generic), offer (core), customer (supporting), and shipping (supporting) subdomains. Solution space: each subdomain is realised, ideally one-to-one, by a bounded context, which contains its own model and its own ubiquitous language"></p>
 </section><section>
 <h2 id="subdomains-and-bounded-contexts"><em>Subdomains</em> and <em>Bounded Contexts</em></h2>
 <blockquote>
@@ -280,7 +280,7 @@
 </section>
 <section data-noprocess="" data-shortcode-slide="" id="domain-subdomains-contexts">
 <h2 id="domain-vs-subdomains-vs-contexts">Domain <em>vs.</em> Subdomains <em>vs.</em> Contexts</h2>
-<p><img src="./domain.svg" alt="An e-commerce domain split into payment (generic), offer (core), customer (supporting), and shipping (supporting) subdomains, each realised by one bounded context with its services, except shipping, realised by a shipping and a tracking context. Every context has its own Customer model, all linked to the same customer identity (CustomerID): as payer in payment (billing address, tax code or VAT number, payment methods), as shopper in the catalog (purchase history, preferences, segment), as account holder in the customer context (personal data, credentials, contacts), and as recipient in shipping (shipping addresses, delivery preferences) and tracking (shipments to track, notification contacts)"></p>
+<p><img src="/10-ddd/domain.svg" alt="An e-commerce domain split into payment (generic), offer (core), customer (supporting), and shipping (supporting) subdomains, each realised by one bounded context with its services, except shipping, realised by a shipping and a tracking context. Every context has its own Customer model, all linked to the same customer identity (CustomerID): as payer in payment (billing address, tax code or VAT number, payment methods), as shopper in the catalog (purchase history, preferences, segment), as account holder in the customer context (personal data, credentials, contacts), and as recipient in shipping (shipping addresses, delivery preferences) and tracking (shipments to track, notification contacts)"></p>
 </section>
 <section data-noprocess="" data-shortcode-slide="" id="same-concept-different-models">
 <h2 id="same-concept-different-models">Same concept, different models</h2>
@@ -311,7 +311,7 @@
 <p><strong>Anti-pattern</strong>: one all-encompassing <code>Customer</code> class shared by every context</p>
 <ul>
 <li>any <em>change</em> for one context <em>affects all the others</em>, and the constraints of different contexts end up <strong>conflicting</strong></li>
-<li>how contexts integrate with each other is the subject of <a href="#/context-map">context maps</a></li>
+<li>how contexts integrate with each other is the subject of <a href="/10-ddd/#/context-map">context maps</a></li>
 </ul>
 </li>
 </ul>
@@ -354,13 +354,13 @@
 </section>
 <section data-noprocess="" data-shortcode-slide="" id="glossary">
 <h2 id="how-a-glossary-may-look-like">How a glossary may look like</h2>
-<p><img src="./glossary.svg" alt="Excerpt of a glossary for an e-commerce domain, as a table with columns term, context, definition, and synonyms to avoid. Basket (offer): the products a customer is considering, not binding, not to be confused with order. Order (offer): a binding request to buy products at the agreed prices. Place an order (offer): turn a basket into an order. Customer appears twice, with different meanings: in payment, whoever is billed (a.k.a. payer); in shipping, whoever receives a shipment (a.k.a. recipient). Shipment (shipping): a parcel carrying part of one order to one address"></p>
+<p><img src="/10-ddd/glossary.svg" alt="Excerpt of a glossary for an e-commerce domain, as a table with columns term, context, definition, and synonyms to avoid. Basket (offer): the products a customer is considering, not binding, not to be confused with order. Order (offer): a binding request to buy products at the agreed prices. Place an order (offer): turn a basket into an order. Customer appears twice, with different meanings: in payment, whoever is billed (a.k.a. payer); in shipping, whoever receives a shipment (a.k.a. recipient). Shipment (shipping): a parcel carrying part of one order to one address"></p>
 <ul>
 <li>one entry per term <em>and</em> per context: the same word may mean different things in different contexts</li>
 </ul>
 </section><section>
 <h2 id="the-glossary-is-reflected-everywhere">The glossary is reflected everywhere</h2>
-<p><img src="./glossary-reflection.svg" alt="The glossary terms (Basket, Order, place, Customer, Shipment) are mirrored by the code (interfaces Basket, Order, Customer, method place, List of Shipment), by the documentation (a page explaining how a customer places a basket, which becomes an order delivered via shipments), and by conversations among a domain expert, a developer, and a manager, who all use the same terms"></p>
+<p><img src="/10-ddd/glossary-reflection.svg" alt="The glossary terms (Basket, Order, place, Customer, Shipment) are mirrored by the code (interfaces Basket, Order, Customer, method place, List of Shipment), by the documentation (a page explaining how a customer places a basket, which becomes an order delivered via shipments), and by conversations among a domain expert, a developer, and a manager, who all use the same terms"></p>
 <ul>
 <li>same words, same meanings, for <em>all</em> people: experts, developers, managers, users</li>
 </ul>
@@ -410,7 +410,7 @@
 </ul>
 </li>
 <li>
-<p>Draw a <strong>context map</strong> (defined <a href="#/context-map">later</a>) tracking</p>
+<p>Draw a <strong>context map</strong> (defined <a href="/10-ddd/#/context-map">later</a>) tracking</p>
 <ul>
 <li>the main <em>contexts</em> and their <em>junctions</em></li>
 <li><em>words</em> whose meaning <em>varies</em> across contexts</li>
@@ -458,7 +458,7 @@ note right: continues with\nbuilding blocks
 <li>Collaborative workshop with domain experts and developers (cf. <a href="https://www.eventstorming.com/">Brandolini</a>)</li>
 <li>Put <em>domain events</em> (past tense) on a timeline, then add commands, actors, aggregates, and policies</li>
 <li>Boundaries between clusters of events suggest <em>bounded contexts</em></li>
-<li>Domain events are introduced <a href="#/domain-events">later</a></li>
+<li>Domain events are introduced <a href="/10-ddd/#/domain-events">later</a></li>
 </ul>
 <br>
 <blockquote>
@@ -466,13 +466,13 @@ note right: continues with\nbuilding blocks
 </blockquote>
 </section><section>
 <h2 id="event-storming-notation">Event Storming: notation</h2>
-<p><img src="./event-storming-notation.svg" alt="Sticky-note colours used in event storming: orange for domain events (e.g. Order Placed), blue for commands (Place Order), small yellow for actors (Customer), large yellow for aggregates (Order), lilac for policies (whenever … then …), green for read models (Basket Summary), pink for external systems (Payment Gateway), and red, tilted, for hot spots (open questions)"></p>
+<p><img src="/10-ddd/event-storming-notation.svg" alt="Sticky-note colours used in event storming: orange for domain events (e.g. Order Placed), blue for commands (Place Order), small yellow for actors (Customer), large yellow for aggregates (Order), lilac for policies (whenever … then …), green for read models (Basket Summary), pink for external systems (Payment Gateway), and red, tilted, for hot spots (open questions)"></p>
 <ul>
 <li>one <em>colour</em> per <strong>kind of sticky note</strong>, on a long paper roll (or a virtual whiteboard)</li>
 </ul>
 </section><section>
 <h2 id="event-storming-big-picture">Event Storming: big picture</h2>
-<p><img src="./event-storming-big-picture.svg" alt="Domain events of an e-commerce placed along a timeline: product added to or removed from basket, order placed, payment authorized or refused, invoice issued, shipment prepared, parcel dispatched, delivered, or returned. Hot spots ask what if stock runs out after placing, and who pays for returns. Dashed boundaries group the events into candidate offer, payment, and shipping contexts"></p>
+<p><img src="/10-ddd/event-storming-big-picture.svg" alt="Domain events of an e-commerce placed along a timeline: product added to or removed from basket, order placed, payment authorized or refused, invoice issued, shipment prepared, parcel dispatched, delivered, or returned. Hot spots ask what if stock runs out after placing, and who pays for returns. Dashed boundaries group the events into candidate offer, payment, and shipping contexts"></p>
 <ol>
 <li>everybody writes the events they know, then the group sorts them in time</li>
 <li>discussions reveal <em>hot spots</em> and the <em>words</em> people use $\rightarrow$ glossary</li>
@@ -480,7 +480,7 @@ note right: continues with\nbuilding blocks
 </ol>
 </section><section>
 <h2 id="event-storming-process-modelling">Event Storming: process modelling</h2>
-<p><img src="./event-storming-process.svg" alt="Process-level event storming: a Customer, informed by the Basket Summary read model, issues the Place Order command, handled by the Order aggregate, which emits Order Placed; a policy (whenever an order is placed, charge the customer) issues the Charge Customer command, sent to the Payment Gateway external system, which emits Payment Authorized, and so on"></p>
+<p><img src="/10-ddd/event-storming-process.svg" alt="Process-level event storming: a Customer, informed by the Basket Summary read model, issues the Place Order command, handled by the Order aggregate, which emits Order Placed; a policy (whenever an order is placed, charge the customer) issues the Charge Customer command, sent to the Payment Gateway external system, which emits Payment Authorized, and so on"></p>
 <ul>
 <li>zoom into one process: <em>actor</em> $\rightarrow$ <em>command</em> $\rightarrow$ <em>aggregate</em> $\rightarrow$ <em>event</em> $\rightarrow$ <em>policy</em> $\rightarrow$ <em>command</em> …</li>
 <li><em>aggregates</em> and <em>events</em> found here become <strong>building blocks</strong> of the model</li>
@@ -494,7 +494,7 @@ note right: continues with\nbuilding blocks
 <h1 id="ddd-building-blocks">DDD Building Blocks</h1>
 </section><section>
 <h2 id="towards-building-blocks">Towards building blocks</h2>
-<p><img src="./domain-to-model.svg" alt="Modelling maps the domain onto the model: a domain concept (e.g. customer) becomes a type (e.g. interface Customer), and each instance of the concept (e.g. Alice, Bob) is reified as an object of that type (alice, bob)"></p>
+<p><img src="/10-ddd/domain-to-model.svg" alt="Modelling maps the domain onto the model: a domain concept (e.g. customer) becomes a type (e.g. interface Customer), and each instance of the concept (e.g. Alice, Bob) is reified as an object of that type (alice, bob)"></p>
 <ul>
 <li>Each <em>concept</em> from each <strong>context</strong> shall become a <em>type</em> in the <strong>model</strong>
 <ul>
@@ -610,7 +610,7 @@ stop
 </ul>
 </section><section>
 <h2 id="building-blocks-concept">Building blocks (concept)</h2>
-<p><img src="./building-blocks.svg" alt="A concept map linking model-driven design to services, entities, value objects, aggregates, factories, and repositories; entities act as aggregate roots and repositories access aggregates"></p>
+<p><img src="/10-ddd/building-blocks.svg" alt="A concept map linking model-driven design to services, entities, value objects, aggregates, factories, and repositories; entities act as aggregate roots and repositories access aggregates"></p>
 </section>
 <section data-noprocess="" data-shortcode-slide="" id="building-blocks-levels">
 <h2 id="building-blocks-at-two-levels">Building blocks at two levels</h2>
@@ -978,7 +978,7 @@ Customer *-r- CustomerID
 </ul>
 </li>
 </ul>
-<p><img src="./aggregate-references.svg" alt="Three aggregates, each with an aggregate root and internal components; references from one aggregate to another aggregate’s root are allowed, while a reference to another aggregate’s internal component is forbidden"></p>
+<p><img src="/10-ddd/aggregate-references.svg" alt="Three aggregates, each with an aggregate root and internal components; references from one aggregate to another aggregate’s root are allowed, while a reference to another aggregate’s internal component is forbidden"></p>
 </section><section>
 <h2 id="aggregate-root-example">Aggregate Root (example)</h2>
 <figure id="plantuml-figure-67d017aacf8ec46a549f2001fc754a67" class="plantuml" alt="A Customer aggregate, whose root Customer owns a CustomerID, and an Order aggregate, whose root Order owns an OrderID, an Address value object, and many OrderItem entities; Order refers to the customer only through its CustomerID" style="width: 100%;height: 65vh;max-width: 95vw;max-height: 80vh;">
@@ -1066,7 +1066,7 @@ Order .l.&gt; CustomerID: refers to\nthe customer\nby ID
 </li>
 <li>One request modifies <em>one</em> aggregate $\rightarrow$ the aggregate is the <strong>transaction boundary</strong> of each request
 <ul>
-<li>changes spanning several aggregates are <em>eventually</em> consistent, via <a href="#/domain-events">domain events</a></li>
+<li>changes spanning several aggregates are <em>eventually</em> consistent, via <a href="/10-ddd/#/domain-events">domain events</a></li>
 </ul>
 </li>
 <li>Domain operations which are not CRUD $\rightarrow$ model them as <em>resources</em> (nouns), not as verbs in the URL
@@ -1178,7 +1178,7 @@ Order .l.&gt; CustomerID: refers to\nthe customer\nby ID
 <blockquote>
 <p>Objects mediating the <em>persistent</em> <strong>storage/retrieval</strong> of other objects</p>
 </blockquote>
-<p><img src="./repositories.svg" alt="A client gets an aggregate from a repository, modifies it, and saves it back; the repository rebuilds (hydrates) the aggregate from data loaded from the database, and stores it there, dealing with whole aggregates only"></p>
+<p><img src="/10-ddd/repositories.svg" alt="A client gets an aggregate from a repository, modifies it, and saves it back; the repository rebuilds (hydrates) the aggregate from data loaded from the database, and stores it there, dealing with whole aggregates only"></p>
 </section><section>
 <h2 id="repositories-details">Repositories (details)</h2>
 <h3 id="purpose">Purpose</h3>
@@ -1283,7 +1283,7 @@ CustomerRegistry --&gt; CustomerID: exploits
 </ul>
 </li>
 <li>Each microservice may adopt a different technology: <em>polyglot persistence</em> (cf. <a href="https://martinfowler.com/bliki/PolyglotPersistence.html">Fowler</a>)</li>
-<li>The repository <em>interface</em> keeps the choice <em>swappable</em> (and <em>mockable</em> in tests, cf. <a href="#/dependency-injection">dependency injection</a>)</li>
+<li>The repository <em>interface</em> keeps the choice <em>swappable</em> (and <em>mockable</em> in tests, cf. <a href="/10-ddd/#/dependency-injection">dependency injection</a>)</li>
 </ul>
 </div>
 <div class="col col-4 ">
@@ -1340,7 +1340,7 @@ rectangle "Database per service" {
 			<tr>
 					<td>Queries across contexts</td>
 					<td>easy (e.g. SQL joins)</td>
-					<td>API composition, or local <em>read models</em> (cf. <a href="#/advanced">CQRS</a>)</td>
+					<td>API composition, or local <em>read models</em> (cf. <a href="/10-ddd/#/advanced">CQRS</a>)</td>
 			</tr>
 			<tr>
 					<td>Transactions across contexts</td>
@@ -1370,13 +1370,13 @@ rectangle "Database per service" {
 <li>e.g. one schema (and one DB user) per service, on the same PostgreSQL instance</li>
 </ul>
 </li>
-<li>a shared database is a hidden <em>shared kernel</em> (cf. <a href="#/strategic-design">strategic design</a>): acceptable only with tight coordination among teams</li>
+<li>a shared database is a hidden <em>shared kernel</em> (cf. <a href="/10-ddd/#/strategic-design">strategic design</a>): acceptable only with tight coordination among teams</li>
 </ul>
 </li>
 <li>
 <p><strong>Consequences</strong> of having one database per service:</p>
 <ul>
-<li>data of other contexts is either <em>requested</em> via their APIs, or <em>replicated</em> locally by listening to their <a href="#/domain-events">domain events</a></li>
+<li>data of other contexts is either <em>requested</em> via their APIs, or <em>replicated</em> locally by listening to their <a href="/10-ddd/#/domain-events">domain events</a></li>
 <li>business transactions spanning several services become <strong>sagas</strong> (cf. <a href="https://microservices.io/patterns/data/saga.html">microservices.io</a>)
 <ul>
 <li>i.e. sequences of <em>local</em> transactions, with <em>compensating</em> actions in case of failure</li>
@@ -1481,7 +1481,7 @@ rectangle "Database per service" {
 <p>Services are most commonly <strong>prosumers</strong> of <em>events</em></p>
 <ul>
 <li>i.e. they both <em>produce</em> and <em>consume</em> events</li>
-<li>events are most commonly <em>domain events</em> (cf. <a href="#/domain-events">later</a>)</li>
+<li>events are most commonly <em>domain events</em> (cf. <a href="/10-ddd/#/domain-events">later</a>)</li>
 </ul>
 </li>
 <li>
@@ -1610,7 +1610,7 @@ OrderID -d[hidden]- CustomerID
 </ul>
 </section><section>
 <h2 id="services-at-the-web-level-pt-2">Services at the Web level (pt. 2)</h2>
-<p><img src="./microservices.svg" alt="A client calls an API gateway via HTTP; the gateway routes ReST requests to the Customer, Order, and Recommendation services, one per bounded context, each with its own database; the Customer service publishes customer events and the Order service publishes order events on a message broker; the Order service consumes customer events, the Recommendation service consumes order events"></p>
+<p><img src="/10-ddd/microservices.svg" alt="A client calls an API gateway via HTTP; the gateway routes ReST requests to the Customer, Order, and Recommendation services, one per bounded context, each with its own database; the Customer service publishes customer events and the Order service publishes order events on a message broker; the Order service consumes customer events, the Recommendation service consumes order events"></p>
 
 </section>
 </section>
@@ -1626,7 +1626,7 @@ OrderID -d[hidden]- CustomerID
 <ul>
 <li>actually, only the event <em>notification</em>/description is reified to a type</li>
 </ul>
-<p><img src="./domain-events.svg" alt="A customer places an order via the Order Management Service, which saves the Order aggregate and then publishes an OrderEvent of kind “placed”; the event notifies a Recommendation Service, which updates the Recommendations aggregate"></p>
+<p><img src="/10-ddd/domain-events.svg" alt="A customer places an order via the Order Management Service, which saves the Order aggregate and then publishes an OrderEvent of kind “placed”; the event notifies a Recommendation Service, which updates the Recommendations aggregate"></p>
 </section><section>
 <h2 id="domain-events-details">Domain Events (details)</h2>
 <h3 id="purpose">Purpose</h3>
@@ -1837,7 +1837,7 @@ note left of OrderEventListener: listener (observer)
 <p>Objects aimed at <strong>creating</strong> other objects</p>
 </blockquote>
 <br>
-<p><img src="./factories.svg" alt="A client delegates entity creation to a factory, which hides the complexity of creating the entity"></p>
+<p><img src="/10-ddd/factories.svg" alt="A client delegates entity creation to a factory, which hides the complexity of creating the entity"></p>
 </section><section>
 <h2 id="factories-details">Factories (details)</h2>
 <h3 id="purpose">Purpose</h3>
@@ -1957,7 +1957,7 @@ CustomerFactory -u-&gt; Customer: creates
 <li>factories <em>reconstitute</em> valid domain objects out of them, or reject them (<code>400</code> / <code>422</code>)</li>
 <li>this keeps the wire format and the domain model <em>independent</em> of each other
 <ul>
-<li>i.e. the inbound side of an <em>anti-corruption layer</em> (cf. <a href="#/strategic-design">strategic design</a>)</li>
+<li>i.e. the inbound side of an <em>anti-corruption layer</em> (cf. <a href="/10-ddd/#/strategic-design">strategic design</a>)</li>
 </ul>
 </li>
 </ul>
@@ -2041,7 +2041,7 @@ CustomerFactory -u-&gt; Customer: creates
 </ul>
 </li>
 </ul>
-<p><img src="./di-motivation.svg" alt="Left: without DI, the service itself creates a SqlOrderStore, so the implementation choice is hard-coded in the client. Right: with DI, a factory first creates the SqlOrderStore and then injects it into the service, which only uses it through the OrderStore interface"></p>
+<p><img src="/10-ddd/di-motivation.svg" alt="Left: without DI, the service itself creates a SqlOrderStore, so the implementation choice is hard-coded in the client. Right: with DI, a factory first creates the SqlOrderStore and then injects it into the service, which only uses it through the OrderStore interface"></p>
 <ul>
 <li>Factories already <em>hide</em> the implementation choice
 <ul>
@@ -2064,7 +2064,7 @@ CustomerFactory -u-&gt; Customer: creates
 <li><em>Delay</em> the choice of the actual implementation of each interface as much as possible</li>
 <li>Do not <em>leak</em> implementation types into public APIs</li>
 </ul>
-<p><img src="./dependency-inversion.svg" alt="Before: OrderManagementServiceImpl depends directly on the SqlOrderStore class. After: OrderManagementServiceImpl depends on the OrderStore interface, which is implemented by both SqlOrderStore and InMemoryOrderStore, so the arrows towards the implementation are inverted"></p>
+<p><img src="/10-ddd/dependency-inversion.svg" alt="Before: OrderManagementServiceImpl depends directly on the SqlOrderStore class. After: OrderManagementServiceImpl depends on the OrderStore interface, which is implemented by both SqlOrderStore and InMemoryOrderStore, so the arrows towards the implementation are inverted"></p>
 </section><section>
 <h2 id="dependency-injection-concept">Dependency Injection (concept)</h2>
 <blockquote>
@@ -2182,7 +2182,7 @@ CustomerFactory -u-&gt; Customer: creates
 <li>one method per interface, specifying <em>which</em> implementation and <em>how</em> to initialise it</li>
 </ul>
 </li>
-<li>In a layered architecture, this is the job of the outermost module (cf. <a href="#/enforcing-architecture">modules</a>)</li>
+<li>In a layered architecture, this is the job of the outermost module (cf. <a href="/10-ddd/#/enforcing-architecture">modules</a>)</li>
 </ul>
 </section><section>
 <h2 id="di-eases-testability">DI eases testability</h2>
@@ -2228,7 +2228,7 @@ CustomerFactory -u-&gt; Customer: creates
 </ul>
 </section><section>
 <h2 id="di-eases-testability-overview">DI eases testability (overview)</h2>
-<p><img src="./di-testing.svg" alt="The same OrderManagementServiceImpl code receives an OrderStore via its constructor in three different set-ups: in production it is wired by ApplicationFactory with a SqlOrderStore; in unit tests it is wired by the test with a Mockito mock; in integration tests it is wired by the test with an InMemoryOrderStore or a SqlOrderStore on a test database run with Testcontainers"></p>
+<p><img src="/10-ddd/di-testing.svg" alt="The same OrderManagementServiceImpl code receives an OrderStore via its constructor in three different set-ups: in production it is wired by ApplicationFactory with a SqlOrderStore; in unit tests it is wired by the test with a Mockito mock; in integration tests it is wired by the test with an InMemoryOrderStore or a SqlOrderStore on a test database run with Testcontainers"></p>
 <ul>
 <li>Only the <em>wiring</em> changes across production, unit tests, and integration tests
 <ul>
@@ -2364,7 +2364,7 @@ This is helpful from several perspectives:</p>
 </blockquote>
 </section><section>
 <h2 id="example-of-bounded-context-map">Example of bounded context map</h2>
-<p><img src="./bounded-contexts.svg" alt="A sales context containing Opportunity, Pipeline, Territory, and Sales Person, connected by Customer and Product to a support context containing Ticket, Defect, and Product Version"></p>
+<p><img src="/10-ddd/bounded-contexts.svg" alt="A sales context containing Opportunity, Pipeline, Territory, and Sales Person, connected by Customer and Product to a support context containing Ticket, Defect, and Product Version"></p>
 <p>(source: <a href="https://martinfowler.com/bliki/BoundedContext.html">Fowler</a>)</p>
 </section><section>
 <h2 id="bounded-contexts--context-maps-best-practices">Bounded Contexts &amp; Context Maps (best practices)</h2>
@@ -2443,7 +2443,7 @@ This is helpful from several perspectives:</p>
 </ul>
 </section><section>
 <h2 id="model-integrity-patterns-background-pt-1">Model integrity patterns (background, pt. 1)</h2>
-<p><img src="./context-map.svg" alt="Three contexts, A, B, and Legacy, each enclosing one or more models; lines between models of different contexts mark contact points between contexts"></p>
+<p><img src="/10-ddd/context-map.svg" alt="Three contexts, A, B, and Legacy, each enclosing one or more models; lines between models of different contexts mark contact points between contexts"></p>
 <ul>
 <li><em>Context maps</em> highlight <strong>relations</strong> among contexts
 <ul>
@@ -2453,7 +2453,7 @@ This is helpful from several perspectives:</p>
 </ul>
 </section><section>
 <h2 id="model-integrity-patterns-background-pt-2">Model integrity patterns (background, pt. 2)</h2>
-<p><img src="./provider-consumer.svg" alt="A downstream Frontend context and an upstream Backend context connected by a line, marked D and U at the two ends"></p>
+<p><img src="/10-ddd/provider-consumer.svg" alt="A downstream Frontend context and an upstream Backend context connected by a line, marked D and U at the two ends"></p>
 <p>Each relation among 2 contexts usually involves 2 ends/roles:</p>
 <ul>
 <li><strong>upstream</strong> end, i.e. the one <em>providing</em> functionalities</li>
@@ -2478,7 +2478,7 @@ This is helpful from several perspectives:</p>
 <p>*trust $\approx$ willingness to collaborate + seek stability</p>
 </section><section>
 <h2 id="shared-kernel">Shared Kernel</h2>
-<p><img src="./shared-kernel.svg" alt="Order and Inventory contexts overlap around a shared kernel, the Product context, whose model is used by both"></p>
+<p><img src="/10-ddd/shared-kernel.svg" alt="Order and Inventory contexts overlap around a shared kernel, the Product context, whose model is used by both"></p>
 <ul>
 <li>
 <p>Best when: multiple contexts <em>share</em> the <strong>same team</strong> / organization / product</p>
@@ -2498,7 +2498,7 @@ This is helpful from several perspectives:</p>
 </ul>
 </section><section>
 <h2 id="customersupplier">Customer–Supplier</h2>
-<p><img src="./customer-supplier.svg" alt="A downstream Frontend context and an upstream Backend context connected by a customer-supplier relationship"></p>
+<p><img src="/10-ddd/customer-supplier.svg" alt="A downstream Frontend context and an upstream Backend context connected by a customer-supplier relationship"></p>
 <ul>
 <li>
 <p><strong>Best when</strong>:</p>
@@ -2528,7 +2528,7 @@ This is helpful from several perspectives:</p>
 </ul>
 </section><section>
 <h2 id="conformist">Conformist</h2>
-<p><img src="./conformist.svg" alt="Your project, downstream, conforms to an upstream fancy Google library; an administrative domain border cuts the line between them"></p>
+<p><img src="/10-ddd/conformist.svg" alt="Your project, downstream, conforms to an upstream fancy Google library; an administrative domain border cuts the line between them"></p>
 <ul>
 <li>
 <p><strong>Best when</strong>:</p>
@@ -2548,7 +2548,7 @@ This is helpful from several perspectives:</p>
 </ul>
 </section><section>
 <h2 id="anti-corruption-layer">Anti-corruption layer</h2>
-<p><img src="./anti-corruption-layer.svg" alt="Your project isolates its model from an upstream random library from GitHub through an anti-corruption translation layer with no business logic"></p>
+<p><img src="/10-ddd/anti-corruption-layer.svg" alt="Your project isolates its model from an upstream random library from GitHub through an anti-corruption translation layer with no business logic"></p>
 <ul>
 <li>
 <p><strong>Best when</strong>:</p>
@@ -2600,7 +2600,7 @@ This is helpful from several perspectives:</p>
 </ul>
 </section><section>
 <h2 id="layered-onion-architecture-concept">Layered (onion) architecture (concept)</h2>
-<p><img src="./layered-architecture.svg" alt="Concentric layers: Domain at the centre, Application and Presentation around it, and Messages, REST API, and Storage as outer adapters"></p>
+<p><img src="/10-ddd/layered-architecture.svg" alt="Concentric layers: Domain at the centre, Application and Presentation around it, and Messages, REST API, and Storage as outer adapters"></p>
 <ul>
 <li><em>outer</em> layers <strong>depend</strong> on <em>inner</em> ones
 <ul>
@@ -2704,7 +2704,7 @@ product ..&gt; mq
 </script>
 
 <ul>
-<li><code>product</code> is the <em>composition root</em>: it wires implementations from all modules (cf. <a href="#/dependency-injection">Dependency Injection</a>)</li>
+<li><code>product</code> is the <em>composition root</em>: it wires implementations from all modules (cf. <a href="/10-ddd/#/dependency-injection">Dependency Injection</a>)</li>
 </ul>
 </section>
 
@@ -2723,7 +2723,7 @@ product ..&gt; mq
 </ul>
 </li>
 </ul>
-<p><img src="./state-vs-flow.svg" alt="Two timelines for a counter: state snapshots record values 0, 1, 2, while a flow records initial value 0 followed by increment events that reconstruct those values"></p>
+<p><img src="/10-ddd/state-vs-flow.svg" alt="Two timelines for a counter: state snapshots record values 0, 1, 2, while a flow records initial value 0 followed by increment events that reconstruct those values"></p>
 </section><section>
 <h2 id="event-sourcing">Event sourcing</h2>
 <blockquote>
@@ -2800,7 +2800,7 @@ product ..&gt; mq
 </ul>
 </section><section>
 <h2 id="cqrs-concept">CQRS concept</h2>
-<p><img src="./cqrs.svg" alt="A UI sends commands to the command model, which validates them, applies domain logic, and writes to the database; the query model reads from the database and serves query results to the UI"></p>
+<p><img src="/10-ddd/cqrs.svg" alt="A UI sends commands to the command model, which validates them, applies domain logic, and writes to the database; the query model reads from the database and serves query results to the UI"></p>
 <p>(source: <a href="https://martinfowler.com/bliki/CQRS.html">Fowler</a>)</p>
 </section><section>
 <h2 id="cqrs-workflow-writing">CQRS workflow (writing)</h2>
@@ -3116,7 +3116,7 @@ product ..&gt; mq
 <li>Let <code>Main</code> be the <strong>composition root</strong></li>
 <li>Rewrite the tests with <em>test doubles</em> (stubs, fakes, mocks), asserting <em>exact</em> fees, without waiting
 <ul>
-<li>cf. <a href="#/dependency-injection">DI eases testability</a></li>
+<li>cf. <a href="/10-ddd/#/dependency-injection">DI eases testability</a></li>
 </ul>
 </li>
 </ol>

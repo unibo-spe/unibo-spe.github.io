@@ -7,7 +7,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"><link rel="stylesheet" href="/reveal-js/dist/reset.css">
 <link rel="stylesheet" href="/reveal-js/dist/reveal.css">
-  <link rel="stylesheet" href="/css/custom-theme.min.d6668e254696494494243cdc32c80c1ff1d921c94383b51f24c771fdb2f531f6.css" id="theme"><link rel="stylesheet" href="/highlight-js/default.min.css">
+  <link rel="stylesheet" href="/css/custom-theme.min.54b62b3f23c7f4ad6d2615cdd73a9b89da90f8210387a6b35cd7b5d1022f7f09.css" id="theme"><link rel="stylesheet" href="/highlight-js/default.min.css">
 <link rel="stylesheet" href="https://raw.githubusercontent.com/DanySK/css-blur-animation/master/blur.css">
 <link href="https://fonts.googleapis.com/css?family=Roboto Mono" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css?family=Oxygen Mono" rel="stylesheet">
@@ -40,20 +40,20 @@
 <h3 id="giovanni-ciatto--giovanniciattouniboit"><a href="mailto:giovanni.ciatto@unibo.it">Giovanni Ciatto — <code>giovanni.ciatto@unibo.it</code></a></h3>
 <br>
 <p>Compiled on: 2026-12-23
- — <a href="?print-pdf&amp;pdfSeparateFragments=false"><i class="fa fa-print" aria-hidden="true"></i> printable version</a></p>
-<p><a href=".."><i class="fa fa-undo" aria-hidden="true"></i> back</a></p>
+ — <a href="/?print-pdf&amp;pdfSeparateFragments=false"><i class="fa fa-print" aria-hidden="true"></i> printable version</a></p>
+<p><a href="/"><i class="fa fa-undo" aria-hidden="true"></i> back</a></p>
 </section><section>
 <h2 id="outline">Outline</h2>
 <ol>
-<li><a href="#/motivation">Motivation</a>: <em>deployment, tasks, and their execution context</em></li>
-<li><a href="#/encapsulation">Encapsulation</a>: <em>virtual machines vs. containers</em></li>
-<li><a href="#/docker">Docker basics</a>: <em>architecture, running containers, managing images</em></li>
-<li><a href="#/images">Images</a>: <em>Dockerfiles, layers, caching, tagging, publishing</em></li>
-<li><a href="#/volumes">Volumes</a>: <em>bind mounts, named volumes, tmpfs</em></li>
-<li><a href="#/networks">Networks</a>: <em>network drivers, exposing and publishing ports</em></li>
-<li><a href="#/compose">Orchestration with Docker Compose</a>: <em>stacks, services, configs, secrets, testing</em></li>
-<li><a href="#/experiments">Running experiments in parallel</a>: <em>from notebooks to parallel, reproducible, containerised experiments</em></li>
-<li><a href="#/swarm">Orchestration with Docker Swarm</a>: <em>clusters, stacks, placement, replication</em></li>
+<li><a href="/09-containerization/#/motivation">Motivation</a>: <em>deployment, tasks, and their execution context</em></li>
+<li><a href="/09-containerization/#/encapsulation">Encapsulation</a>: <em>virtual machines vs. containers</em></li>
+<li><a href="/09-containerization/#/docker">Docker basics</a>: <em>architecture, running containers, managing images</em></li>
+<li><a href="/09-containerization/#/images">Images</a>: <em>Dockerfiles, layers, caching, tagging, publishing</em></li>
+<li><a href="/09-containerization/#/volumes">Volumes</a>: <em>bind mounts, named volumes, tmpfs</em></li>
+<li><a href="/09-containerization/#/networks">Networks</a>: <em>network drivers, exposing and publishing ports</em></li>
+<li><a href="/09-containerization/#/compose">Orchestration with Docker Compose</a>: <em>stacks, services, configs, secrets, testing</em></li>
+<li><a href="/09-containerization/#/experiments">Running experiments in parallel</a>: <em>from notebooks to parallel, reproducible, containerised experiments</em></li>
+<li><a href="/09-containerization/#/swarm">Orchestration with Docker Swarm</a>: <em>clusters, stacks, placement, replication</em></li>
 </ol>
 </section>
 
@@ -109,7 +109,7 @@
 </ul>
 </li>
 </ul>
-<p><img src="./jobs-vs-services.svg" alt="Jobs vs. services: a job reads its input, computes, writes its output, and terminates by itself; a service runs indefinitely, possibly replicated, serving requests from clients"></p>
+<p><img src="/09-containerization/jobs-vs-services.svg" alt="Jobs vs. services: a job reads its input, computes, writes its output, and terminates by itself; a service runs indefinitely, possibly replicated, serving requests from clients"></p>
 </section><section>
 <h2 id="what-to-deploy-pt-2">What to deploy? (pt. 2)</h2>
 <h3 id="short-lived-tasks">Short-lived tasks</h3>
@@ -416,10 +416,10 @@ Encapsulated components have a clear <strong>interface</strong> which is the onl
 </ul>
 </section><section>
 <h2 id="scaling-up-to-the-cluster-level-pt-2">Scaling up to the cluster level (pt. 2)</h2>
-<p><img src="./cluster-scheduling.svg" alt="Scaling up to the cluster level: users submit tasks with requirements to a single access point, which allocates them onto the nodes of the cluster matching requirements with capabilities and balancing the load"></p>
+<p><img src="/09-containerization/cluster-scheduling.svg" alt="Scaling up to the cluster level: users submit tasks with requirements to a single access point, which allocates them onto the nodes of the cluster matching requirements with capabilities and balancing the load"></p>
 <ul>
 <li>The access point (e.g. a container orchestrator) decides <em>where</em> each task runs, so users do not have to</li>
-<li>Tasks declare their <strong>requirements</strong>, nodes expose their <strong>capabilities</strong> (cf. <a href="#/labelling-nodes">labelling nodes</a> in Swarm)</li>
+<li>Tasks declare their <strong>requirements</strong>, nodes expose their <strong>capabilities</strong> (cf. <a href="/09-containerization/#/labelling-nodes">labelling nodes</a> in Swarm)</li>
 </ul>
 </section><section>
 <h2 id="why-containers-pt-1">Why containers? (pt. 1)</h2>
@@ -468,7 +468,7 @@ Encapsulated components have a clear <strong>interface</strong> which is the onl
 </ul>
 </li>
 </ul>
-<p><img src="./containerisation-vs-orchestration.svg" alt="Containerisation: a Dockerfile is built into image my-service, which is run as containers. Orchestration: a compose.yaml file describes a stack, deployed onto a single host via docker compose up, or onto a Swarm cluster via docker stack deploy"></p>
+<p><img src="/09-containerization/containerisation-vs-orchestration.svg" alt="Containerisation: a Dockerfile is built into image my-service, which is run as containers. Orchestration: a compose.yaml file describes a stack, deployed onto a single host via docker compose up, or onto a Swarm cluster via docker stack deploy"></p>
 </section><section>
 <h2 id="main-abstractions">Main abstractions</h2>
 <h3 id="encapsulation-level">Encapsulation level</h3>
@@ -498,7 +498,7 @@ Encapsulated components have a clear <strong>interface</strong> which is the onl
 
 </section><section>
 <h2 id="main-abstractions-overview">Main abstractions (overview)</h2>
-<p><img src="./abstractions.svg" alt="Main abstractions. Encapsulation level: the CLI talks to the engine of a host, which pulls/pushes images (stacks of layers) from/to a registry, runs containers as instances of images (each with its R/W layer), mounts volumes and attaches networks to them. Orchestration level: a cluster of nodes runs stacks, i.e. sets of services, each one consisting of replicated containers placed onto nodes, possibly using secrets"></p>
+<p><img src="/09-containerization/abstractions.svg" alt="Main abstractions. Encapsulation level: the CLI talks to the engine of a host, which pulls/pushes images (stacks of layers) from/to a registry, runs containers as instances of images (each with its R/W layer), mounts volumes and attaches networks to them. Orchestration level: a cluster of nodes runs stacks, i.e. sets of services, each one consisting of replicated containers placed onto nodes, possibly using secrets"></p>
 </section>
 
 <section data-noprocess="" data-shortcode-slide="" id="docker">
@@ -513,7 +513,7 @@ Encapsulated components have a clear <strong>interface</strong> which is the onl
 <li><strong>Docker Compose</strong>: a tool for orchestrating containers on a single machine</li>
 <li><strong>Docker Swarm</strong> (mode): the Engine’s built-in support for orchestrating containers on a cluster of machines</li>
 </ul>
-<p><img src="./architecture.svg" alt="Docker architecture: the CLI client talks to the Docker daemon on the host, which manages containers and images, and pulls images from a registry"></p>
+<p><img src="/09-containerization/architecture.svg" alt="Docker architecture: the CLI client talks to the Docker daemon on the host, which manages containers and images, and pulls images from a registry"></p>
 </section><section>
 <h2 id="configure-docker-locally">Configure Docker locally</h2>
 <ol>
@@ -589,7 +589,7 @@ Encapsulated components have a clear <strong>interface</strong> which is the onl
 </ul>
 </section><section>
 <h2 id="container-lifecycle">Container lifecycle</h2>
-<p><img src="./container-lifecycle.svg" alt="Container lifecycle: docker create makes a created container from an image, docker start runs it, it becomes exited when its process ends or upon docker stop, it can be started again, and docker rm removes it together with its R/W layer; docker run does create and start, –rm removes the container upon exit"></p>
+<p><img src="/09-containerization/container-lifecycle.svg" alt="Container lifecycle: docker create makes a created container from an image, docker start runs it, it becomes exited when its process ends or upon docker stop, it can be started again, and docker rm removes it together with its R/W layer; docker run does create and start, –rm removes the container upon exit"></p>
 <ul>
 <li><code>docker ps</code> lists <em>running</em> containers, <code>docker ps -a</code> lists <em>all</em> of them (including <em>created</em> and <em>exited</em> ones)</li>
 <li><code>docker start</code> / <code>docker stop</code> / <code>docker rm</code> accept container <em>names</em> (cf. <code>--name</code>) or <em>IDs</em></li>
@@ -624,7 +624,7 @@ Encapsulated components have a clear <strong>interface</strong> which is the onl
 </div>
 
 <div class="col col-6 ">
-    <p><img src="./outside-world.svg" alt="Interaction with the outside world: environment variables (-e), volumes (-v) and published ports (-p) are the only channels between container my-service and its host"></p>
+    <p><img src="/09-containerization/outside-world.svg" alt="Interaction with the outside world: environment variables (-e), volumes (-v) and published ports (-p) are the only channels between container my-service and its host"></p>
 
 </div>
 
@@ -633,7 +633,7 @@ Encapsulated components have a clear <strong>interface</strong> which is the onl
 </section><section>
 <h2 id="managing-images">Managing images</h2>
 <p>Every image has a unique <strong>ID</strong>, and may have an associated <strong>name</strong> (including a <strong>tag</strong>)</p>
-<p><img src="./image-name.svg" alt="Anatomy of an image name: docker.io/library/python:3.14 consists of registry (default docker.io), namespace (library for official images), repository, and tag (default latest)"></p>
+<p><img src="/09-containerization/image-name.svg" alt="Anatomy of an image name: docker.io/library/python:3.14 consists of registry (default docker.io), namespace (library for official images), repository, and tag (default latest)"></p>
 <p>The subcommand <code>images</code> lists the pulled images and their associated information</p>
 <p>The subcommand <code>image</code> allows for running maintenance tasks, e.g.</p>
 <ul>
@@ -761,7 +761,7 @@ Encapsulated components have a clear <strong>interface</strong> which is the onl
 </section><section>
 <h2 id="layers-and-caching-pt-1">Layers and caching (pt. 1)</h2>
 <p>Every <em>filesystem-changing</em> instruction in a <code>Dockerfile</code> generates a <em>new layer</em>, the others only set the image <em>configuration</em>:</p>
-<p><img src="./layers-build.svg" alt="docker build turns each filesystem-changing Dockerfile instruction (FROM, RUN, COPY) into a read-only layer of image my-service, stacked on top of the previous one, while WORKDIR, ENV, EXPOSE and CMD only set the image configuration"></p>
+<p><img src="/09-containerization/layers-build.svg" alt="docker build turns each filesystem-changing Dockerfile instruction (FROM, RUN, COPY) into a read-only layer of image my-service, stacked on top of the previous one, while WORKDIR, ENV, EXPOSE and CMD only set the image configuration"></p>
 <p>A layer is a <em>diff</em> w.r.t. the previous one</p>
 <p>In other words, Docker keeps track of what information is added to the image at each step</p>
 </section><section>
@@ -774,7 +774,7 @@ Encapsulated components have a clear <strong>interface</strong> which is the onl
 <ul>
 <li>e.g. rebuilding <code>my-service</code> after editing <code>index.mjs</code> only:</li>
 </ul>
-<p><img src="./layers-cache.svg" alt="When rebuilding my-service after editing index.mjs only, steps 1 to 5 (including npm install) are taken from the build cache, while COPY . . and all subsequent steps are re-executed"></p>
+<p><img src="/09-containerization/layers-cache.svg" alt="When rebuilding my-service after editing index.mjs only, steps 1 to 5 (including npm install) are taken from the build cache, while COPY . . and all subsequent steps are re-executed"></p>
 </section>
 
 <section data-noprocess="" data-shortcode-slide="" id="caching">
@@ -784,14 +784,14 @@ Encapsulated components have a clear <strong>interface</strong> which is the onl
 <ul>
 <li>i.e. <code>COPY . .</code> followed by <code>RUN npm install</code>, rather than <code>COPY package.json ./</code>, <code>RUN npm install</code>, <code>COPY . .</code></li>
 </ul>
-<p><img src="./layers-cache-naive.svg" alt="With a Dockerfile copying the whole project before npm install, editing index.mjs invalidates COPY . . and all subsequent steps, including the slow npm install"></p>
+<p><img src="/09-containerization/layers-cache-naive.svg" alt="With a Dockerfile copying the whole project before npm install, editing index.mjs invalidates COPY . . and all subsequent steps, including the slow npm install"></p>
 <blockquote>
 <p><strong>Rule of thumb</strong>: order instructions from the <em>least</em> to the <em>most</em> frequently changing, and copy dependency declarations (<code>package.json</code>, <code>requirements.txt</code>, <code>build.gradle.kts</code>, …) separately from the source code</p>
 </blockquote>
 </section><section>
 <h2 id="layers-and-caching-pt-4">Layers and caching (pt. 4)</h2>
 <p>When the container is run, the image layers are <em>read-only</em>, and the container has a <em>read-write</em> layer on top of them</p>
-<p><img src="./rw-layer.svg" alt="A container adds a thin read-write layer, discarded upon removal, on top of the read-only layers of image my-service, which are shared by all containers of that image"></p>
+<p><img src="/09-containerization/rw-layer.svg" alt="A container adds a thin read-write layer, discarded upon removal, on top of the read-only layers of image my-service, which are shared by all containers of that image"></p>
 <p>So, when a container is <strong>removed</strong> (not merely stopped), the read-write layer is discarded, and the image layers are kept</p>
 <p>In this way, the <em>space occupied</em> by the container is <em>minimal</em></p>
 </section><section>
@@ -846,7 +846,7 @@ Encapsulated components have a clear <strong>interface</strong> which is the onl
 </ul>
 </li>
 </ul>
-<p><img src="./publish-flow.svg" alt="Publishing images: build my-image:0.1.0 locally, tag it as &lt;username&gt;/my-image:0.1.0, push it to Docker Hub, then any other machine can pull and run it"></p>
+<p><img src="/09-containerization/publish-flow.svg" alt="Publishing images: build my-image:0.1.0 locally, tag it as &lt;username&gt;/my-image:0.1.0, push it to Docker Hub, then any other machine can pull and run it"></p>
 </section><section>
 <h2 id="building-docker-images-in-ci">Building Docker images in CI</h2>
 <ul>
@@ -887,7 +887,7 @@ Encapsulated components have a clear <strong>interface</strong> which is the onl
 </ul>
 </section><section>
 <h2 id="sorts-of-volumes-pt-1">Sorts of volumes (pt. 1)</h2>
-<p><img src="./volume-types-bind.svg" alt="Bind mount: a host directory ($(pwd)/shared) is mounted on /data inside the container"></p>
+<p><img src="/09-containerization/volume-types-bind.svg" alt="Bind mount: a host directory ($(pwd)/shared) is mounted on /data inside the container"></p>
 <ul>
 <li><strong>Bind mount</strong>: a host directory is <strong>mounted</strong> into the container
 <ul>
@@ -907,7 +907,7 @@ Encapsulated components have a clear <strong>interface</strong> which is the onl
 </ul>
 </section><section>
 <h2 id="sorts-of-volumes-pt-2">Sorts of volumes (pt. 2)</h2>
-<p><img src="./volume-types-named.svg" alt="Named volume: a Docker-managed volume (my-volume) is mounted on /data inside the container"></p>
+<p><img src="/09-containerization/volume-types-named.svg" alt="Named volume: a Docker-managed volume (my-volume) is mounted on /data inside the container"></p>
 <ul>
 <li><strong>Named volumes</strong>: virtual drives managed by Docker
 <ul>
@@ -930,7 +930,7 @@ Encapsulated components have a clear <strong>interface</strong> which is the onl
 </ul>
 </section><section>
 <h2 id="sorts-of-volumes-pt-3">Sorts of volumes (pt. 3)</h2>
-<p><img src="./volume-types-tmpfs.svg" alt="Tmpfs mount: an in-memory file system is mounted on /data inside the container"></p>
+<p><img src="/09-containerization/volume-types-tmpfs.svg" alt="Tmpfs mount: an in-memory file system is mounted on /data inside the container"></p>
 <ul>
 <li><strong>Tmpfs mount</strong> [Linux-only]: a temporary file system, living only as long as the container is alive
 <ul>
@@ -948,11 +948,11 @@ Encapsulated components have a clear <strong>interface</strong> which is the onl
 </ul>
 </section><section>
 <h2 id="volumes-in-practice">Volumes in practice</h2>
-<p><img src="./volumes-example.svg" alt="Volumes in practice: named volumes db_data and wordpress_data persist the data of containers db and wordpress, and are also mounted read-only by a backup container, which writes into the host directory /home/$USER/backups via a bind mount"></p>
+<p><img src="/09-containerization/volumes-example.svg" alt="Volumes in practice: named volumes db_data and wordpress_data persist the data of containers db and wordpress, and are also mounted read-only by a backup container, which writes into the host directory /home/$USER/backups via a bind mount"></p>
 <ul>
 <li>Named volumes <code>db_data</code> and <code>wordpress_data</code> <strong>persist</strong> the data of the <code>db</code> and <code>wordpress</code> containers
 <ul>
-<li>cf. the WordPress stack in the <a href="#/compose">Docker Compose part</a>, where Compose prefixes their names with the project name</li>
+<li>cf. the WordPress stack in the <a href="/09-containerization/#/compose">Docker Compose part</a>, where Compose prefixes their names with the project name</li>
 </ul>
 </li>
 <li>The same volumes can be <strong>shared</strong> with other containers, e.g. a one-shot <code>backup</code> container mounting them read-only…</li>
@@ -1237,7 +1237,7 @@ drwx-----x 3 root root 4096  2 nov 11.13 ..
 </ul>
 </section><section>
 <h2 id="sudo-powered-containers-pt-2">Sudo-powered containers (pt. 2)</h2>
-<p><img src="./docker-socket.svg" alt="Sudo-powered containers: the host’s Docker socket is bind-mounted into container sudo, so the docker CLI inside it drives the host’s daemon, which creates new containers as siblings of sudo, on the host"></p>
+<p><img src="/09-containerization/docker-socket.svg" alt="Sudo-powered containers: the host’s Docker socket is bind-mounted into container sudo, so the docker CLI inside it drives the host’s daemon, which creates new containers as siblings of sudo, on the host"></p>
 <ul>
 <li>Containers created from <em>within</em> <code>sudo</code> are <strong>siblings</strong> of <code>sudo</code> on the host, not nested inside it
 <ul>
@@ -1278,7 +1278,7 @@ drwx-----x 3 root root 4096  2 nov 11.13 ..
 </section><section>
 <h2 id="sorts-of-networks-pt-1">Sorts of networks (pt. 1)</h2>
 <p>Different sorts of networks are available in Docker, depending on the <strong>driver</strong>:</p>
-<p><img src="./networks.svg" alt="Docker network drivers: bridge (default; either the predefined bridge network or user-defined ones such as my-network), host, and none for single hosts; overlay for clusters (Swarm)"></p>
+<p><img src="/09-containerization/networks.svg" alt="Docker network drivers: bridge (default; either the predefined bridge network or user-defined ones such as my-network), host, and none for single hosts; overlay for clusters (Swarm)"></p>
 </section><section>
 <h2 id="sorts-of-networks-pt-2">Sorts of networks (pt. 2)</h2>
 <p>Available drivers:</p>
@@ -1517,15 +1517,15 @@ drwx-----x 3 root root 4096  2 nov 11.13 ..
 </ol>
 </section><section>
 <h2 id="overlay-network">Overlay network</h2>
-<p><img src="./overlay-network.svg" alt="Overlay network agents_network spans node-1 and node-2: containers webservice and agent on node-1, and agent on node-2, get addresses in 10.0.1.0/24 and communicate as if on the same network, with traffic tunnelled over the LAN among the nodes"></p>
+<p><img src="/09-containerization/overlay-network.svg" alt="Overlay network agents_network spans node-1 and node-2: containers webservice and agent on node-1, and agent on node-2, get addresses in 10.0.1.0/24 and communicate as if on the same network, with traffic tunnelled over the LAN among the nodes"></p>
 <ul>
-<li><strong>Virtual network</strong> spanning <em>multiple hosts</em>, i.e. the nodes of a <a href="#/swarm">Swarm</a> cluster
+<li><strong>Virtual network</strong> spanning <em>multiple hosts</em>, i.e. the nodes of a <a href="/09-containerization/#/swarm">Swarm</a> cluster
 <ul>
 <li>containers attached to it communicate as if they were on the same host, regardless of the node they run on</li>
 <li>traffic among nodes is <em>encapsulated</em> (<a href="https://en.wikipedia.org/wiki/Virtual_Extensible_LAN">VXLAN</a>) over the network the nodes are attached to</li>
 </ul>
 </li>
-<li>E.g. the <code>agents_network</code> network of the <a href="#/portainer">Portainer stack</a>, later in this lecture
+<li>E.g. the <code>agents_network</code> network of the <a href="/09-containerization/#/portainer">Portainer stack</a>, later in this lecture
 <ul>
 <li>created via <code>docker network create --driver overlay --attachable my-overlay</code> on a manager, or declared in a stack file</li>
 </ul>
@@ -1583,7 +1583,7 @@ f034da93c476   my-service   "/bin/sh -c 'npm run…"   4 seconds ago   Up 3 seco
 </ul>
 </section><section>
 <h2 id="exposing-ports-pt-3">Exposing ports (pt. 3)</h2>
-<p><img src="./port-publishing.svg" alt="Exposing vs. publishing ports: EXPOSE 8080 alone does not make the port reachable from outside; -P maps it onto a random host port (e.g. 32773); -p 8888:8080 maps it onto host port 8888"></p>
+<p><img src="/09-containerization/port-publishing.svg" alt="Exposing vs. publishing ports: EXPOSE 8080 alone does not make the port reachable from outside; -P maps it onto a random host port (e.g. 32773); -p 8888:8080 maps it onto host port 8888"></p>
 <ul>
 <li><code>EXPOSE</code> only <em>documents</em> the port: it is <strong>publishing</strong> (<code>-P</code> or <code>-p</code>) that makes it reachable from outside the host</li>
 <li><code>-p</code> also accepts an IP to bind to, e.g. <code>-p 127.0.0.1:8888:8080</code> publishes the port on the loopback interface only</li>
@@ -2006,7 +2006,7 @@ f034da93c476   my-service   "/bin/sh -c 'npm run…"   4 seconds ago   Up 3 seco
 </blockquote>
 </section><section>
 <h2 id="docker-compose-commands-what-is-created-and-removed">Docker Compose commands: what is created and removed</h2>
-<p><img src="./compose-up-down.svg" alt="docker compose up creates the stack’s containers, networks and volumes; docker compose down removes containers and networks but keeps volumes; docker compose down -v also removes volumes, losing their data"></p>
+<p><img src="/09-containerization/compose-up-down.svg" alt="docker compose up creates the stack’s containers, networks and volumes; docker compose down removes containers and networks but keeps volumes; docker compose down -v also removes volumes, losing their data"></p>
 <ul>
 <li>Names are prefixed by the <em>project name</em>, i.e. the name of the directory containing <code>compose.yaml</code> (e.g. <code>your-dir</code>)
 <ul>
@@ -2247,7 +2247,7 @@ b304d1ae5404   bridge               bridge    local
 </ul>
 </section><section>
 <h2 id="docker-compose-for-testing-the-workflow">Docker Compose for testing: the workflow</h2>
-<p><img src="./compose-testing-workflow.svg" alt="Testing with Docker Compose, in general: before all tests, the test suite asks Docker Compose to start the infrastructural component and waits until it is ready; for each test, the test suite exercises the system under test, which uses the component, then checks the result; after all tests, the test suite asks Docker Compose to stop and remove the component"></p>
+<p><img src="/09-containerization/compose-testing-workflow.svg" alt="Testing with Docker Compose, in general: before all tests, the test suite asks Docker Compose to start the infrastructural component and waits until it is ready; for each test, the test suite exercises the system under test, which uses the component, then checks the result; after all tests, the test suite asks Docker Compose to stop and remove the component"></p>
 </section><section>
 <h2 id="exercise-docker-compose-for-testing--junit-pt-1">Exercise: Docker Compose for testing + JUnit (pt. 1)</h2>
 <h3 id="domain-model">Domain model</h3>
@@ -2458,7 +2458,7 @@ package "java sql" {
 
 </section><section>
 <h2 id="exercise-docker-compose-for-testing--junit-expected-workflow">Exercise: Docker Compose for testing + JUnit (expected workflow)</h2>
-<p><img src="./compose-testing.svg" alt="Testing with Docker Compose: before all tests, the JUnit class runs docker compose up –wait, which starts MariaDB and waits for its healthcheck; each test then queries the database; after all tests, docker compose down stops and removes it"></p>
+<p><img src="/09-containerization/compose-testing.svg" alt="Testing with Docker Compose: before all tests, the JUnit class runs docker compose up –wait, which starts MariaDB and waits for its healthcheck; each test then queries the database; after all tests, docker compose down stops and removes it"></p>
 </section>
 
 
@@ -2558,7 +2558,7 @@ package "java sql" {
 <li>
 <p>The <code>db_data</code> <em>named volume</em> keeps the DB files</p>
 <ul>
-<li>it survives <code>docker compose down</code>, unless explicitly removed (cf. <a href="#/volumes">volumes</a>)</li>
+<li>it survives <code>docker compose down</code>, unless explicitly removed (cf. <a href="/09-containerization/#/volumes">volumes</a>)</li>
 </ul>
 </li>
 <li>
@@ -2831,7 +2831,7 @@ package "java sql" {
 </section><section>
 <h2 id="experiments-as-jobs">Experiments as jobs</h2>
 <blockquote>
-<p>Recall: <a href="#/motivation">jobs</a> eventually terminate, and may exploit <strong>parallelism</strong> to speed up the computation</p>
+<p>Recall: <a href="/09-containerization/#/motivation">jobs</a> eventually terminate, and may exploit <strong>parallelism</strong> to speed up the computation</p>
 </blockquote>
 <ul>
 <li>
@@ -2883,7 +2883,7 @@ from a Jupyter notebook to parallel, containerised experiments</p>
     
 
 <div class="col col-7 ">
-    <p><img src="./notebook.svg" alt="A Jupyter notebook (experiment.ipynb): code cells run on demand by a kernel, with execution counters, text cells, hard-coded parameters, and outputs (text and plots) stored inside the file itself"></p>
+    <p><img src="/09-containerization/notebook.svg" alt="A Jupyter notebook (experiment.ipynb): code cells run on demand by a kernel, with execution counters, text cells, hard-coded parameters, and outputs (text and plots) stored inside the file itself"></p>
 
 </div>
 
@@ -3065,7 +3065,7 @@ from a Jupyter notebook to parallel, containerised experiments</p>
 <div class="col col-6 ">
     <ul>
 <li>The <strong>environment</strong> becomes <em>explicit</em>: Python version (<code>ARG</code>), <em>pinned</em> dependencies (<code>requirements.txt</code>)</li>
-<li>Dependencies are installed <em>before</em> copying the code (cf. <a href="#/caching">caching</a>)</li>
+<li>Dependencies are installed <em>before</em> copying the code (cf. <a href="/09-containerization/#/caching">caching</a>)</li>
 <li>Results go to <code>/data</code>, <em>bind-mounted</em> onto <code>./data</code> on the host</li>
 <li>Parameters can be overridden in the Compose file (<code>environment</code>)</li>
 <li>Running the experiment, on any machine with Docker: <code>docker compose up</code></li>
@@ -3078,7 +3078,7 @@ from a Jupyter notebook to parallel, containerised experiments</p>
 </section><section>
 <h2 id="step-3-who-owns-the-results">Step 3: who owns the results?</h2>
 <blockquote>
-<p>Recall: files written by containers via bind mounts are <a href="#/bind-mounts-ownership">owned by <code>root</code></a> on the host</p>
+<p>Recall: files written by containers via bind mounts are <a href="/09-containerization/#/bind-mounts-ownership">owned by <code>root</code></a> on the host</p>
 </blockquote>
 
 <div class="multiCol">
@@ -3118,7 +3118,7 @@ from a Jupyter notebook to parallel, containerised experiments</p>
 
 </section><section>
 <h2 id="step-4-do-not-run-the-same-experiment-twice">Step 4: do not run the same experiment twice</h2>
-<p><img src="./experiment-skip.svg" alt="Skipping experiments already executed: the parameters are serialised into a footprint, hashed into an experiment ID, and if a file named after that ID already exists under data, the experiment is skipped; otherwise it runs and saves its results, writing the ID file last"></p>
+<p><img src="/09-containerization/experiment-skip.svg" alt="Skipping experiments already executed: the parameters are serialised into a footprint, hashed into an experiment ID, and if a file named after that ID already exists under data, the experiment is skipped; otherwise it runs and saves its results, writing the ID file last"></p>
 <ul>
 <li>Parameter sweeps take long, and get <em>interrupted</em>: re-running <code>docker compose up</code> should only run the <em>missing</em> experiments</li>
 <li>Results are saved <strong>before</strong> the ID file: a run is considered <em>done</em> only if it completed</li>
@@ -3271,7 +3271,7 @@ from a Jupyter notebook to parallel, containerised experiments</p>
 
 </section><section>
 <h2 id="step-6-one-service-per-configuration-pt-2">Step 6: one service per configuration (pt. 2)</h2>
-<p><img src="./experiments-parallel.svg" alt="Parallel experiments with Docker Compose: one image, four services (dt, mlp, lr, svm) differing only in their MODEL_* environment variable, run in parallel by docker compose up with capped resources, each one writing its results into its own directory under ./data on the host"></p>
+<p><img src="/09-containerization/experiments-parallel.svg" alt="Parallel experiments with Docker Compose: one image, four services (dt, mlp, lr, svm) differing only in their MODEL_* environment variable, run in parallel by docker compose up with capped resources, each one writing its results into its own directory under ./data on the host"></p>
 <ul>
 <li><code>docker compose up</code>: builds the image (once), then runs <strong>all</strong> experiments <strong>in parallel</strong></li>
 <li><code>docker compose up experiment-svm</code>: runs just <em>one</em> of them</li>
@@ -3410,13 +3410,13 @@ from a Jupyter notebook to parallel, containerised experiments</p>
 
 <div class="col col-6 ">
     <ul>
-<li>The same stack can be deployed on a <a href="#/swarm">Swarm</a>, to run experiments on <em>several</em> nodes</li>
+<li>The same stack can be deployed on a <a href="/09-containerization/#/swarm">Swarm</a>, to run experiments on <em>several</em> nodes</li>
 <li>Differences w.r.t. Compose:
 <ul>
-<li>Swarm does not <code>build</code>: the image must be <a href="#/publishing">pushed</a> to a registry first</li>
+<li>Swarm does not <code>build</code>: the image must be <a href="/09-containerization/#/publishing">pushed</a> to a registry first</li>
 <li><code>mode: replicated-job</code>: tasks run until they <em>complete</em> (exit code 0), rather than forever</li>
 <li><code>restart_policy: none</code>: failed experiments are not restarted in a loop</li>
-<li>results must land on <a href="#/sharing-among-nodes">storage shared among nodes</a>, e.g. NFS</li>
+<li>results must land on <a href="/09-containerization/#/sharing-among-nodes">storage shared among nodes</a>, e.g. NFS</li>
 </ul>
 </li>
 <li><code>docker service ls</code> reports progress, e.g. <code>0/1 (1/1 completed)</code></li>
@@ -3449,7 +3449,7 @@ from a Jupyter notebook to parallel, containerised experiments</p>
 </ul>
 </li>
 <li>
-<p>Bonus: build the image and run the experiments in CI (cf. <a href="../07-ci/">Continuous Integration</a>)</p>
+<p>Bonus: build the image and run the experiments in CI (cf. <a href="/07-ci/">Continuous Integration</a>)</p>
 </li>
 </ol>
 </section>
@@ -3498,7 +3498,7 @@ from a Jupyter notebook to parallel, containerised experiments</p>
 </ul>
 </section><section>
 <h2 id="swarm-architecture">Swarm architecture</h2>
-<p><img src="./swarm-architecture.svg" alt="Docker Swarm architecture: the CLI sends the stack to a manager; managers agree on the cluster state via Raft and dispatch tasks (containers) to workers, possibly running tasks themselves"></p>
+<p><img src="/09-containerization/swarm-architecture.svg" alt="Docker Swarm architecture: the CLI sends the stack to a manager; managers agree on the cluster state via Raft and dispatch tasks (containers) to workers, possibly running tasks themselves"></p>
 <ul>
 <li>Docker Compose deploys a stack on a <em>single</em> host, Docker Swarm deploys it on a <strong>cluster</strong> of hosts (<em>nodes</em>)</li>
 <li>Users submit stacks to <strong>managers</strong> (e.g. via <code>docker stack deploy</code>), which keep the cluster state <em>consistent</em> via Raft</li>
@@ -3510,7 +3510,7 @@ from a Jupyter notebook to parallel, containerised experiments</p>
   
 <h2 id="a-local-swarm-via-docker-in-docker">A local Swarm via Docker-in-Docker</h2>
 <blockquote>
-<p><strong>Disclaimer</strong>: in this lecture, the Swarm cluster is made of <a href="#/networks">Docker-in-Docker</a> (DinD) containers, all running on <em>your own</em> machine</p>
+<p><strong>Disclaimer</strong>: in this lecture, the Swarm cluster is made of <a href="/09-containerization/#/networks">Docker-in-Docker</a> (DinD) containers, all running on <em>your own</em> machine</p>
 </blockquote>
 <ul>
 <li>
@@ -3523,7 +3523,7 @@ from a Jupyter notebook to parallel, containerised experiments</p>
 <p>Why? DinD is the <strong>smoother</strong> way to obtain a <strong>reproducible</strong> and <strong>stable</strong> <em>didactical</em> environment:</p>
 <ul>
 <li><em>same</em> cluster for everybody, regardless of OS (Linux, Mac, Windows) and of Docker flavour (Engine, Desktop)</li>
-<li><em>no</em> firewalls, VMs, or port forwarding in the way (cf. <a href="#/swarm-troubleshooting">troubleshooting</a> for real machines)</li>
+<li><em>no</em> firewalls, VMs, or port forwarding in the way (cf. <a href="/09-containerization/#/swarm-troubleshooting">troubleshooting</a> for real machines)</li>
 <li><em>no</em> need for several machines, nor for a working LAN in the classroom</li>
 <li><em>disposable</em>: the cluster is created and destroyed with one command, your own Docker daemon is left untouched</li>
 </ul>
@@ -3587,7 +3587,7 @@ from a Jupyter notebook to parallel, containerised experiments</p>
 </span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span>- <span style="color:#d20;background-color:#fff0f0">"9443:9443"</span><span style="color:#bbb">           </span><span style="color:#888"># Portainer</span><span style="color:#bbb">
 </span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span>- <span style="color:#d20;background-color:#fff0f0">"8889:8889"</span><span style="color:#bbb">           </span><span style="color:#888"># later examples</span><span style="color:#bbb">
 </span></span></span><span style="display:flex;"><span><span style="color:#bbb">      </span>- <span style="color:#d20;background-color:#fff0f0">"8890:8890"</span><span style="color:#bbb">
-</span></span></span></code></pre></div><p>(full file <a href="./swarm-dind.yaml">here</a>)</p>
+</span></span></span></code></pre></div><p>(full file <a href="/09-containerization/swarm-dind.yaml">here</a>)</p>
 
 </div>
 
@@ -3610,7 +3610,7 @@ from a Jupyter notebook to parallel, containerised experiments</p>
 <p><code>gateway</code> publishes the ports of the <em>services</em> deployed later on the Swarm</p>
 <ul>
 <li>it simply <em>relays</em> each TCP connection to the same port of <code>master</code> (via <a href="https://linux.die.net/man/1/socat"><code>socat</code></a>)</li>
-<li>then the <a href="#/routing-mesh">routing mesh</a> forwards it to the node actually running the service</li>
+<li>then the <a href="/09-containerization/#/routing-mesh">routing mesh</a> forwards it to the node actually running the service</li>
 <li>why not publishing them on <code>master</code> directly? Docker Desktop’s port forwarding produces packets that the routing mesh of a <em>nested</em> daemon drops, when the service runs on another node
 <ul>
 <li><code>gateway</code> opens <em>fresh</em> connections, which are handled correctly</li>
@@ -3662,7 +3662,7 @@ mlipjs2czcoapauecp1haswlf     worker-2   Ready     Active                       
 </section><section>
 <h2 id="building-the-cluster-on-real-machines">Building the cluster on real machines</h2>
 <blockquote>
-<p>Not needed for this lecture (cf. <a href="#/swarm-dind">DinD Swarm</a>), but this is how a <em>real</em> cluster is built</p>
+<p>Not needed for this lecture (cf. <a href="/09-containerization/#/swarm-dind">DinD Swarm</a>), but this is how a <em>real</em> cluster is built</p>
 </blockquote>
 <ol>
 <li>
@@ -3760,7 +3760,7 @@ To add a manager to this swarm, run 'docker swarm join-token manager' and follow
 </ol>
 </section><section>
 <h2 id="swarm-on-docker-desktop">Swarm on Docker Desktop</h2>
-<p><img src="./desktop-swarm.svg" alt="Swarm on Docker Desktop: the daemon runs in a VM whose address is not reachable from the LAN; port forwarding on the PC redirects TCP traffic from ACTUAL_IP to the VM, so other nodes must join via ACTUAL_IP"></p>
+<p><img src="/09-containerization/desktop-swarm.svg" alt="Swarm on Docker Desktop: the daemon runs in a VM whose address is not reachable from the LAN; port forwarding on the PC redirects TCP traffic from ACTUAL_IP to the VM, so other nodes must join via ACTUAL_IP"></p>
 <ul>
 <li>The address printed by <code>docker swarm init</code> (<code>NODE_ADDRESS</code>) belongs to the Docker Desktop <em>VM</em>, which is not reachable from the LAN</li>
 <li>Other nodes must join via the PC’s address (<code>ACTUAL_IP</code>), and the PC must forward Swarm traffic to the VM (cf. next slide)</li>
@@ -3926,7 +3926,7 @@ To add a manager to this swarm, run 'docker swarm join-token manager' and follow
 <p>Let’s save the code on the left in a file named <code>portainer.yml</code></p>
 </li>
 <li>
-<p>Let’s deploy the stack on the <a href="#/swarm-dind">DinD Swarm</a> (i.e. with <code>DOCKER_HOST</code> pointing to <code>master</code>) via <code>docker stack deploy -c portainer.yml portainer</code></p>
+<p>Let’s deploy the stack on the <a href="/09-containerization/#/swarm-dind">DinD Swarm</a> (i.e. with <code>DOCKER_HOST</code> pointing to <code>master</code>) via <code>docker stack deploy -c portainer.yml portainer</code></p>
 </li>
 <li>
 <p>Let’s then browse to <a href="https://localhost:9443">https://localhost:9443</a> (via <code>gateway</code>)</p>
@@ -4070,7 +4070,7 @@ To add a manager to this swarm, run 'docker swarm join-token manager' and follow
 <p>This can be done <em>programmatically</em>….</p>
 <ul>
 <li>e.g. via <code>docker node update --label-add KEY=VALUE NODE</code> (where <code>NODE</code> is the node’s ID or hostname)</li>
-<li>e.g. let’s mark all workers of the <a href="#/swarm-dind">DinD Swarm</a> as CPU-capable, for the next examples:
+<li>e.g. let’s mark all workers of the <a href="/09-containerization/#/swarm-dind">DinD Swarm</a> as CPU-capable, for the next examples:
 <div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="nohighlight" data-noescape=""><span style="display:flex;"><span><span style="color:#080;font-weight:bold">for</span> i in <span style="color:#00d;font-weight:bold">1</span> <span style="color:#00d;font-weight:bold">2</span> 3; <span style="color:#080;font-weight:bold">do</span> docker node update --label-add capabilities.cpu=yes worker-<span style="color:#369">$i</span>; <span style="color:#080;font-weight:bold">done</span>
 </span></span></code></pre></div></li>
 </ul>
@@ -4091,7 +4091,7 @@ To add a manager to this swarm, run 'docker swarm join-token manager' and follow
 </ul>
 </section><section>
 <h2 id="example-of-placement-constraints">Example of placement constraints</h2>
-<p>Full stack: <a href="./wordpress-swarm.yaml">wordpress-swarm.yaml</a> (continued in the right column).</p>
+<p>Full stack: <a href="/09-containerization/wordpress-swarm.yaml">wordpress-swarm.yaml</a> (continued in the right column).</p>
 
 <div class="multiCol">
     
@@ -4174,14 +4174,14 @@ To add a manager to this swarm, run 'docker swarm join-token manager' and follow
 </ul>
 </li>
 <li>
-<p>Full file: <a href="./wordpress-swarm.yaml">wordpress-swarm.yaml</a></p>
+<p>Full file: <a href="/09-containerization/wordpress-swarm.yaml">wordpress-swarm.yaml</a></p>
 <ul>
 <li>deploy from a manager: <code>docker stack deploy -c wordpress-swarm.yaml wordpress</code></li>
 <li><code>depends_on</code> is ignored by Swarm</li>
 </ul>
 </li>
 <li>
-<p>E.g., on the <a href="#/swarm-dind">DinD Swarm</a> (nodes <code>master</code>, <code>worker-N</code>):</p>
+<p>E.g., on the <a href="/09-containerization/#/swarm-dind">DinD Swarm</a> (nodes <code>master</code>, <code>worker-N</code>):</p>
 <ul>
 <li>node <code>worker-1</code> has <em>storage</em> capabilities (<code>docker node update --label-add capabilities.storage=yes worker-1</code>)</li>
 <li>node <code>worker-2</code> has <em>web</em> capabilities (<code>docker node update --label-add capabilities.web=yes worker-2</code>)</li>
@@ -4195,7 +4195,7 @@ To add a manager to this swarm, run 'docker swarm join-token manager' and follow
 </div>
 
 <div class="col col-6 ">
-    <p><img src="./placement-constraints.svg" alt="Placement constraints: service db can only run on nodes labelled capabilities.storage=yes (worker-1), service wordpress only on nodes labelled capabilities.web=yes (worker-2)"></p>
+    <p><img src="/09-containerization/placement-constraints.svg" alt="Placement constraints: service db can only run on nodes labelled capabilities.storage=yes (worker-1), service wordpress only on nodes labelled capabilities.web=yes (worker-2)"></p>
 
 </div>
 
@@ -4224,7 +4224,7 @@ To add a manager to this swarm, run 'docker swarm join-token manager' and follow
 </ul>
 </li>
 </ul>
-<p><img src="./routing-mesh.svg" alt="Swarm routing mesh: port 8889 is published on every node; a request to master:8889 enters the ingress network, which forwards it to the only wordpress replica, running on worker-2"></p>
+<p><img src="/09-containerization/routing-mesh.svg" alt="Swarm routing mesh: port 8889 is published on every node; a request to master:8889 enters the ingress network, which forwards it to the only wordpress replica, running on worker-2"></p>
 </section><section>
 <h2 id="service-replication-pt-1">Service replication (pt. 1)</h2>
 <ul>
@@ -4266,7 +4266,7 @@ To add a manager to this swarm, run 'docker swarm join-token manager' and follow
 </ul>
 </section><section>
 <h2 id="service-replication-pt-2">Service replication (pt. 2)</h2>
-<p><img src="./replication-modes.svg" alt="Service replication: in global mode, each node runs exactly one replica; in replicated mode, 5 replicas are spread over the nodes labelled capabilities.cpu=yes, at most 2 per node, while the unlabelled node runs none"></p>
+<p><img src="/09-containerization/replication-modes.svg" alt="Service replication: in global mode, each node runs exactly one replica; in replicated mode, 5 replicas are spread over the nodes labelled capabilities.cpu=yes, at most 2 per node, while the unlabelled node runs none"></p>
 <ul>
 <li><code>global</code> services follow the cluster: when a node joins, it gets a replica; when it leaves, its replica is gone</li>
 <li><code>replicated</code> services keep <em>exactly</em> <code>N</code> replicas alive, re-scheduling them when a node fails (if constraints allow)</li>
@@ -4325,7 +4325,7 @@ To add a manager to this swarm, run 'docker swarm join-token manager' and follow
     <ol>
 <li>
 <p>Several replicas of the same service are created, spread over the CPU-capable nodes (i.e. the 3 workers):</p>
-<p><img src="./portainer-replicated-service.png" alt="Portainer services view: 10 replicas of service ws spread over the nodes"></p>
+<p><img src="/09-containerization/portainer-replicated-service.png" alt="Portainer services view: 10 replicas of service ws spread over the nodes"></p>
 </li>
 </ol>
 <br>
@@ -4372,13 +4372,13 @@ To add a manager to this swarm, run 'docker swarm join-token manager' and follow
     <ol>
 <li>
 <p>Several replicas of the simulation are created…</p>
-<p><img src="./portainer-fake-simulation.png" alt="Portainer services view: 3 replicas of the simulation, on 3 different nodes"></p>
+<p><img src="/09-containerization/portainer-fake-simulation.png" alt="Portainer services view: 3 replicas of the simulation, on 3 different nodes"></p>
 </li>
 <li>
 <p>… as well as several volumes!</p>
-<p><img src="./portainer-fake-simulation-volumes.png" alt="Portainer volumes view: one shared_volume per node hosting a replica"></p>
+<p><img src="/09-containerization/portainer-fake-simulation-volumes.png" alt="Portainer volumes view: one shared_volume per node hosting a replica"></p>
 <ul>
-<li>one per replica, on the same node as the replica (i.e. one on each worker of the <a href="#/swarm-dind">DinD Swarm</a>)</li>
+<li>one per replica, on the same node as the replica (i.e. one on each worker of the <a href="/09-containerization/#/swarm-dind">DinD Swarm</a>)</li>
 </ul>
 </li>
 <li>
@@ -4407,7 +4407,7 @@ To add a manager to this swarm, run 'docker swarm join-token manager' and follow
 <li>
 <p>To share data, volumes must be backed by some <strong>network file system</strong> reachable from all nodes</p>
 <ul>
-<li>e.g. an <a href="https://en.wikipedia.org/wiki/Network_File_System">NFS</a> server, as discussed for <a href="#/compose">volumes in Compose</a></li>
+<li>e.g. an <a href="https://en.wikipedia.org/wiki/Network_File_System">NFS</a> server, as discussed for <a href="/09-containerization/#/compose">volumes in Compose</a></li>
 </ul>
 <div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="nohighlight" data-noescape=""><span style="display:flex;"><span><span style="color:#b06;font-weight:bold">services</span>:<span style="color:#bbb">
 </span></span></span><span style="display:flex;"><span><span style="color:#bbb">  </span><span style="color:#b06;font-weight:bold">simulation</span>:<span style="color:#bbb">
@@ -4435,7 +4435,7 @@ To add a manager to this swarm, run 'docker swarm join-token manager' and follow
 </div>
 
 <div class="col col-6 ">
-    <p><img src="./nfs-volumes.svg" alt="Sharing data among nodes: each node creates its own local shared_volume, but all of them are backed by the same folder exported by an NFS server, so all replicas see the same data"></p>
+    <p><img src="/09-containerization/nfs-volumes.svg" alt="Sharing data among nodes: each node creates its own local shared_volume, but all of them are backed by the same folder exported by an NFS server, so all replicas see the same data"></p>
 
 </div>
 
@@ -4445,8 +4445,8 @@ To add a manager to this swarm, run 'docker swarm join-token manager' and follow
 <h1 id="lecture-is-over">Lecture is Over</h1>
 <br>
 <p>Compiled on: 2026-12-23
- — <a href="?print-pdf&amp;pdfSeparateFragments=false"><i class="fa fa-print" aria-hidden="true"></i> printable version</a></p>
-<p><a href="../#/toc"><i class="fa fa-undo" aria-hidden="true"></i> back to ToC</a></p>
+ — <a href="/?print-pdf&amp;pdfSeparateFragments=false"><i class="fa fa-print" aria-hidden="true"></i> printable version</a></p>
+<p><a href="/#/toc"><i class="fa fa-undo" aria-hidden="true"></i> back to ToC</a></p>
 </section>
 
   

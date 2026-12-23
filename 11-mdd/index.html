@@ -7,7 +7,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"><link rel="stylesheet" href="/reveal-js/dist/reset.css">
 <link rel="stylesheet" href="/reveal-js/dist/reveal.css">
-  <link rel="stylesheet" href="/css/custom-theme.min.d6668e254696494494243cdc32c80c1ff1d921c94383b51f24c771fdb2f531f6.css" id="theme"><link rel="stylesheet" href="/highlight-js/default.min.css">
+  <link rel="stylesheet" href="/css/custom-theme.min.54b62b3f23c7f4ad6d2615cdd73a9b89da90f8210387a6b35cd7b5d1022f7f09.css" id="theme"><link rel="stylesheet" href="/highlight-js/default.min.css">
 <link rel="stylesheet" href="https://raw.githubusercontent.com/DanySK/css-blur-animation/master/blur.css">
 <link href="https://fonts.googleapis.com/css?family=Roboto Mono" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css?family=Oxygen Mono" rel="stylesheet">
@@ -43,8 +43,8 @@
 <h3 id="giovanni-ciatto--giovanniciattouniboit"><a href="mailto:giovanni.ciatto@unibo.it">Giovanni Ciatto — <code>giovanni.ciatto@unibo.it</code></a></h3>
 <br>
 <p>Compiled on: 2026-12-23
- — <a href="?print-pdf&amp;pdfSeparateFragments=false"><i class="fa fa-print" aria-hidden="true"></i> printable version</a></p>
-<p><a href=".."><i class="fa fa-undo" aria-hidden="true"></i> back</a></p>
+ — <a href="/?print-pdf&amp;pdfSeparateFragments=false"><i class="fa fa-print" aria-hidden="true"></i> printable version</a></p>
+<p><a href="/"><i class="fa fa-undo" aria-hidden="true"></i> back</a></p>
 </section><section>
 <h2 id="lecture-goals">Lecture goals</h2>
 <ul>
@@ -56,13 +56,13 @@
 </section><section>
 <h2 id="outline">Outline</h2>
 <ol>
-<li><a href="#/metamodelling">Meta-modelling</a>: <em>models, meta-models, meta-meta-models, Ecore, abstract vs. concrete syntax</em></li>
-<li><a href="#/mdd">Model-driven development</a>: <em>modelling first, automation of implementation</em></li>
-<li><a href="#/dsl">Domain-specific languages</a>: <em>what they are, examples, DSL vs. GPL</em></li>
-<li><a href="#/dsl-engineering">DSL engineering</a>: <em>semantics, translation vs. interpretation, internal vs. external DSLs</em></li>
-<li><a href="#/dsl-llm">DSLs in the LLM era</a>: <em>LLMs vs. code generators, DSLs as targets for LLMs</em></li>
-<li><a href="#/mdd-practice">MDD in practice</a>: <em>tools, LSP, Xtext</em></li>
-<li><a href="#/running-example">Running example: Sheduler</a>: <em>grammar, validation, scoping, execution engine, generator, interpreter</em>
+<li><a href="/11-mdd/#/metamodelling">Meta-modelling</a>: <em>models, meta-models, meta-meta-models, Ecore, abstract vs. concrete syntax</em></li>
+<li><a href="/11-mdd/#/mdd">Model-driven development</a>: <em>modelling first, automation of implementation</em></li>
+<li><a href="/11-mdd/#/dsl">Domain-specific languages</a>: <em>what they are, examples, DSL vs. GPL</em></li>
+<li><a href="/11-mdd/#/dsl-engineering">DSL engineering</a>: <em>semantics, translation vs. interpretation, internal vs. external DSLs</em></li>
+<li><a href="/11-mdd/#/dsl-llm">DSLs in the LLM era</a>: <em>LLMs vs. code generators, DSLs as targets for LLMs</em></li>
+<li><a href="/11-mdd/#/mdd-practice">MDD in practice</a>: <em>tools, LSP, Xtext</em></li>
+<li><a href="/11-mdd/#/running-example">Running example: Sheduler</a>: <em>grammar, validation, scoping, execution engine, generator, interpreter</em>
 <ul>
 <li>each exercise has its <strong>solution</strong> in a vertical sub-section (press <em>down</em> to see it, <em>right</em> to skip it)</li>
 </ul>
@@ -119,7 +119,7 @@
 
 <div class="multiCol">
     <div class="col col-6 ">
-    <p><img src="metamodelling-architecture.svg" alt="Four stacked layers, M3 meta-metamodel, M2 metamodel, M1 model, M0 instances: each layer describes the one below and is an instance of the one above; M3 describes, and is an instance of, itself"></p>
+    <p><img src="/11-mdd/metamodelling-architecture.svg" alt="Four stacked layers, M3 meta-metamodel, M2 metamodel, M1 model, M0 instances: each layer describes the one below and is an instance of the one above; M3 describes, and is an instance of, itself"></p>
 </div>
 <div class="col col-6 ">
     <p>OMG’s four-layer architecture (cf. <a href="https://www.omg.org/spec/MOF">MOF specification</a>):</p>
@@ -138,7 +138,7 @@
 
 </section><section>
 <h2 id="meta-model-hierarchy-example">Meta-model hierarchy example</h2>
-<p><img src="metamodelling-architecture-example.svg" alt="Example of the four layers: MOF at M3 (instance of itself); UML, UML profiles, and custom domain-specific modelling languages at M2, all instances of MOF; models A and B at M1, instances of UML or of the custom DSML; real-world objects at M0, instances of model A"></p>
+<p><img src="/11-mdd/metamodelling-architecture-example.svg" alt="Example of the four layers: MOF at M3 (instance of itself); UML, UML profiles, and custom domain-specific modelling languages at M2, all instances of MOF; models A and B at M1, instances of UML or of the custom DSML; real-world objects at M0, instances of model A"></p>
 </section><section>
 <h2 id="instance-of-vs-conforms-to"><em>Instance of</em> vs. <em>conforms to</em></h2>
 <ul>
@@ -162,7 +162,7 @@
 <li>
 <p>Checking conformance is a <strong>mechanical</strong> activity</p>
 <ul>
-<li>this is precisely what <strong>parsers</strong> and <strong>validators</strong> do (we will write one in <a href="#/exercise-1">Exercise 1</a>)</li>
+<li>this is precisely what <strong>parsers</strong> and <strong>validators</strong> do (we will write one in <a href="/11-mdd/#/exercise-1">Exercise 1</a>)</li>
 </ul>
 </li>
 <li>
@@ -277,13 +277,13 @@
 inv uniqueAuthorNames: self.authors-&gt;isUnique(a | a.name)
 inv nonEmptyTitle: self.title.size() &gt; 0
 </code></pre></li>
-<li>Xtext’s way: <strong>validation rules</strong> written in a GPL (Java), see <a href="#/exercise-1">Exercise 1</a></li>
+<li>Xtext’s way: <strong>validation rules</strong> written in a GPL (Java), see <a href="/11-mdd/#/exercise-1">Exercise 1</a></li>
 </ul>
 </li>
 <li>
 <p>Takeaway: <strong>meta-model + well-formedness rules</strong> = what it means for a model to be <em>correct</em></p>
 <ul>
-<li><em>dynamic semantics</em> (what a correct model <strong>does</strong> when executed) comes later, from the <a href="#/dsl-engineering">execution engine</a></li>
+<li><em>dynamic semantics</em> (what a correct model <strong>does</strong> when executed) comes later, from the <a href="/11-mdd/#/dsl-engineering">execution engine</a></li>
 </ul>
 </li>
 </ul>
@@ -440,7 +440,7 @@ inv nonEmptyTitle: self.title.size() &gt; 0
 </code></pre>
 </div>
 <div class="col  ">
-    <p><img src="./dot-example.svg" alt="Graphical representation of the DOT code on the left"></p>
+    <p><img src="/11-mdd/dot-example.svg" alt="Graphical representation of the DOT code on the left"></p>
 </div>
 </div>
 <ul>
@@ -807,7 +807,7 @@ pension contribution InpsGLA paid by employer 2/3 and employee 1/3 {
 </ul>
 </li>
 <li>
-<p>More on this topic in the <a href="../03-internal-dsls/">lecture on internal DSLs in Kotlin</a></p>
+<p>More on this topic in the <a href="/03-internal-dsls/">lecture on internal DSLs in Kotlin</a></p>
 </li>
 </ul>
 </section><section>
@@ -850,7 +850,7 @@ pension contribution InpsGLA paid by employer 2/3 and employee 1/3 {
 <li>domain: build-automation</li>
 <li>this is pure Kotlin + Gradle library (containing an “<em>execution engine</em>”)</li>
 <li>Gradle library is designed to be used as Kotlin DSL</li>
-<li>details in the <a href="../04-build-automation/">lecture on build automation</a></li>
+<li>details in the <a href="/04-build-automation/">lecture on build automation</a></li>
 </ul>
 </section><section>
 <h2 id="key-aspects-of-internal-dsl">Key aspects of <em>internal</em> DSL</h2>
@@ -1115,7 +1115,7 @@ pension contribution InpsGLA paid by employer 2/3 and employee 1/3 {
 </ul>
 </section><section>
 <h2 id="key-idea-behind-lsp">Key idea behind LSP</h2>
-<p><img src="./lsp.svg" alt="Without LSP, each of N languages (TypeScript, Python, Kotlin) needs a dedicated integration with each of M editors (IntelliJ IDEA, Neovim, VSCodium), i.e. N × M integrations; with LSP, each language and each editor implements the protocol once (completion, diagnostics, hover, formatting, definition, …), i.e. N + M integrations"></p>
+<p><img src="/11-mdd/lsp.svg" alt="Without LSP, each of N languages (TypeScript, Python, Kotlin) needs a dedicated integration with each of M editors (IntelliJ IDEA, Neovim, VSCodium), i.e. N × M integrations; with LSP, each language and each editor implements the protocol once (completion, diagnostics, hover, formatting, definition, …), i.e. N + M integrations"></p>
 <ul>
 <li>
 <p>de-facto standard protocol among IDEs</p>
@@ -1481,7 +1481,7 @@ pension contribution InpsGLA paid by employer 2/3 and employee 1/3 {
 <p><code>generateXtendStub = false</code> / <code>preferXtendStubs = false</code>: stubs are generated in <em>Java</em> rather than in <a href="https://eclipse.dev/Xtext/xtend/"><em>Xtend</em></a></p>
 </li>
 <li>
-<p><code>generateJavaMain = true</code> produces the <code>Main</code> class of the command-line compiler (see <a href="#/exercise-4">Exercise 4</a>)</p>
+<p><code>generateJavaMain = true</code> produces the <code>Main</code> class of the command-line compiler (see <a href="/11-mdd/#/exercise-4">Exercise 4</a>)</p>
 </li>
 </ul>
 
@@ -1566,7 +1566,7 @@ pension contribution InpsGLA paid by employer 2/3 and employee 1/3 {
 			<tr>
 					<td><code>feature=[Type]</code></td>
 					<td><code>after=[Task]</code></td>
-					<td>a <strong>cross</strong>-<code>EReference</code> (resolved by <em>linking</em>, see <a href="#/exercise-2">scoping</a>)</td>
+					<td>a <strong>cross</strong>-<code>EReference</code> (resolved by <em>linking</em>, see <a href="/11-mdd/#/exercise-2">scoping</a>)</td>
 			</tr>
 			<tr>
 					<td><code>+=</code></td>
@@ -1612,7 +1612,7 @@ pension contribution InpsGLA paid by employer 2/3 and employee 1/3 {
 <li>a <code>ShedulerFactory</code> to create instances</li>
 <li>a <code>ShedulerPackage</code>, describing the meta-model <em>reflectively</em>
 <ul>
-<li>e.g. <code>ShedulerPackage.Literals.TASK__NAME</code> is the <code>EAttribute</code> object for <code>Task.name</code>, used in <a href="#/exercise-1">validation</a></li>
+<li>e.g. <code>ShedulerPackage.Literals.TASK__NAME</code> is the <code>EAttribute</code> object for <code>Task.name</code>, used in <a href="/11-mdd/#/exercise-1">validation</a></li>
 </ul>
 </li>
 </ul>
@@ -1694,7 +1694,7 @@ pension contribution InpsGLA paid by employer 2/3 and employee 1/3 {
 </code></pre></li>
 <li>
 <p>What you should see (press <strong>Ctrl+Space</strong> to see the <em>auto-completion</em> menu)
-<img src="./web-shed.png" alt="Web playground"></p>
+<img src="/11-mdd/web-shed.png" alt="Web playground"></p>
 </li>
 </ul>
 </section>
@@ -1702,7 +1702,7 @@ pension contribution InpsGLA paid by employer 2/3 and employee 1/3 {
 <section data-noprocess="" data-shortcode-slide="" id="pipeline">
   
 <h2 id="the-language-pipeline">The language pipeline</h2>
-<p><img src="./xtext-pipeline.svg" alt="Pipeline of the Sheduler language: a .shed file is (1) parsed into a model by the parser generated from Sheduler.xtext, (2) linked, i.e. its [Task] references are resolved by the ShedulerScopeProvider (Exercise 2), (3) validated by the ShedulerValidator (Exercise 1), then either (4a) translated into Java code by the ShedulerGenerator (Exercise 3) or (4b) interpreted by the ShedulerInterpreter (Exercise 4); both rely on the execution engine made of ShedulerRuntime and ShedulerTask (Exercise 5). Errors from stages 1 to 3 are shown in the editor via LSP, stage 4 only runs on error-free models"></p>
+<p><img src="/11-mdd/xtext-pipeline.svg" alt="Pipeline of the Sheduler language: a .shed file is (1) parsed into a model by the parser generated from Sheduler.xtext, (2) linked, i.e. its [Task] references are resolved by the ShedulerScopeProvider (Exercise 2), (3) validated by the ShedulerValidator (Exercise 1), then either (4a) translated into Java code by the ShedulerGenerator (Exercise 3) or (4b) interpreted by the ShedulerInterpreter (Exercise 4); both rely on the execution engine made of ShedulerRuntime and ShedulerTask (Exercise 5). Errors from stages 1 to 3 are shown in the editor via LSP, stage 4 only runs on error-free models"></p>
 <ul>
 <li>Every tool for external DSLs implements (a variant of) this pipeline</li>
 <li>Xtext <strong>generates</strong> stage 1 entirely, and gives <em>default</em> implementations for stages 2 and 3</li>
@@ -2012,7 +2012,7 @@ pension contribution InpsGLA paid by employer 2/3 and employee 1/3 {
 </ul>
 </li>
 <li>
-<p>Why rule 8 at all? A task scheduled <code>after</code> another one inherits its timing from it (see <a href="#/exercise-5">Exercise 5</a>)</p>
+<p>Why rule 8 at all? A task scheduled <code>after</code> another one inherits its timing from it (see <a href="/11-mdd/#/exercise-5">Exercise 5</a>)</p>
 </li>
 </ul>
 
@@ -2106,7 +2106,7 @@ pension contribution InpsGLA paid by employer 2/3 and employee 1/3 {
 </ul>
 </li>
 <li>Same constraints could be checked by a <em>validator</em>, but then completion would still propose wrong candidates</li>
-<li>Excluding the task itself is <em>not</em> required, yet it prevents the simplest cycle (longer cycles: <a href="#/exercise-5">Exercise 5</a>)</li>
+<li>Excluding the task itself is <em>not</em> required, yet it prevents the simplest cycle (longer cycles: <a href="/11-mdd/#/exercise-5">Exercise 5</a>)</li>
 </ul>
 
 </section>
@@ -2167,7 +2167,7 @@ pension contribution InpsGLA paid by employer 2/3 and employee 1/3 {
 </ol>
 </section><section>
 <h2 id="example-the-shedulerruntime-and-shedulertask-classes">Example: the <code>ShedulerRuntime</code> and <code>ShedulerTask</code> classes</h2>
-<p>Given in package <code>it.unibo.spe.mdd.sheduler.runtime</code> (<code>ShedulerTask</code> shown <em>before</em> <a href="#/exercise-5">Exercise 5</a>):</p>
+<p>Given in package <code>it.unibo.spe.mdd.sheduler.runtime</code> (<code>ShedulerTask</code> shown <em>before</em> <a href="/11-mdd/#/exercise-5">Exercise 5</a>):</p>
 
 <div class="multiCol">
     <div class="col  ">
@@ -2269,7 +2269,7 @@ pension contribution InpsGLA paid by employer 2/3 and employee 1/3 {
 <li>
 <p><code>executeAsync</code> does <em>not</em> wait for the process to terminate</p>
 <ul>
-<li>fine for independent tasks, <em>not</em> enough for dependencies (see <a href="#/exercise-5">Exercise 5</a>)</li>
+<li>fine for independent tasks, <em>not</em> enough for dependencies (see <a href="/11-mdd/#/exercise-5">Exercise 5</a>)</li>
 </ul>
 </li>
 </ul>
@@ -2485,7 +2485,7 @@ pool otherPool {
 <li>
 <p>The generator assumes a <strong>valid</strong> model, and does not re-check it</p>
 <ul>
-<li>validation is a <em>precondition</em> of generation (see <a href="#/pipeline">the pipeline</a>)</li>
+<li>validation is a <em>precondition</em> of generation (see <a href="/11-mdd/#/pipeline">the pipeline</a>)</li>
 </ul>
 </li>
 <li>
@@ -2609,7 +2609,7 @@ pool otherPool {
 </span></span></span><span style="display:flex;"><span>}<span style="color:#bbb">
 </span></span></span></code></pre></div><p>What to notice:</p>
 <ul>
-<li>Compare with <code>generateTask</code> in the <a href="#/exercise-3">generator</a>: <strong>same</strong> case analysis, but here we <em>call</em> the factories instead of <em>printing</em> calls to them
+<li>Compare with <code>generateTask</code> in the <a href="/11-mdd/#/exercise-3">generator</a>: <strong>same</strong> case analysis, but here we <em>call</em> the factories instead of <em>printing</em> calls to them
 <ul>
 <li>interpreter and generator are two back-ends of the same language: they must have the <em>same semantics</em></li>
 <li>a good test: run both on the same models, and compare the resulting <code>ShedulerTask</code>s</li>
@@ -2661,7 +2661,7 @@ pool otherPool {
 <ul>
 <li><code>A after B</code>: every time <code>B</code> runs, <code>A</code> runs right <strong>after</strong> <code>B</code> has <em>terminated</em></li>
 <li><code>A before B</code>: every time <code>B</code> runs, <code>A</code> runs (and terminates) right <strong>before</strong> <code>B</code></li>
-<li><code>B</code> is the <strong>anchor</strong> of <code>A</code>: <code>A</code> has no timing of its own (hence rule 8 of <a href="#/exercise-1">Exercise 1</a>)</li>
+<li><code>B</code> is the <strong>anchor</strong> of <code>A</code>: <code>A</code> has no timing of its own (hence rule 8 of <a href="/11-mdd/#/exercise-1">Exercise 1</a>)</li>
 </ul>
 </li>
 <li>
@@ -2855,7 +2855,7 @@ pool otherPool {
 <li>
 <p>The <strong>syntax</strong> of dependencies existed since the beginning: the <strong>semantics</strong> required decisions and a refactoring</p>
 <ul>
-<li>adding a feature to a DSL means touching <em>every</em> stage of the <a href="#/pipeline">pipeline</a>: grammar, scoping, validation, engine, back-ends</li>
+<li>adding a feature to a DSL means touching <em>every</em> stage of the <a href="/11-mdd/#/pipeline">pipeline</a>: grammar, scoping, validation, engine, back-ends</li>
 </ul>
 </li>
 <li>
@@ -2865,7 +2865,7 @@ pool otherPool {
 </ul>
 </li>
 <li>
-<p><code>tasks.indexOf(task.getAfter())</code> works because, thanks to our <a href="#/exercise-2">scoping</a>, anchors are always in the <strong>same pool</strong></p>
+<p><code>tasks.indexOf(task.getAfter())</code> works because, thanks to our <a href="/11-mdd/#/exercise-2">scoping</a>, anchors are always in the <strong>same pool</strong></p>
 <ul>
 <li>the generator silently <strong>relies</strong> on scoping and validation: change one, and the others may break</li>
 </ul>
@@ -2890,8 +2890,8 @@ pool otherPool {
 <h1 id="lecture-is-over">Lecture is Over</h1>
 <br>
 <p>Compiled on: 2026-12-23
- — <a href="?print-pdf&amp;pdfSeparateFragments=false"><i class="fa fa-print" aria-hidden="true"></i> printable version</a></p>
-<p><a href="../#/toc"><i class="fa fa-undo" aria-hidden="true"></i> back to ToC</a></p>
+ — <a href="/?print-pdf&amp;pdfSeparateFragments=false"><i class="fa fa-print" aria-hidden="true"></i> printable version</a></p>
+<p><a href="/#/toc"><i class="fa fa-undo" aria-hidden="true"></i> back to ToC</a></p>
 </section>
 
   

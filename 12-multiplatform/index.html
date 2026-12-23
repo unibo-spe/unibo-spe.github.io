@@ -7,7 +7,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"><link rel="stylesheet" href="/reveal-js/dist/reset.css">
 <link rel="stylesheet" href="/reveal-js/dist/reveal.css">
-  <link rel="stylesheet" href="/css/custom-theme.min.d6668e254696494494243cdc32c80c1ff1d921c94383b51f24c771fdb2f531f6.css" id="theme"><link rel="stylesheet" href="/highlight-js/default.min.css">
+  <link rel="stylesheet" href="/css/custom-theme.min.54b62b3f23c7f4ad6d2615cdd73a9b89da90f8210387a6b35cd7b5d1022f7f09.css" id="theme"><link rel="stylesheet" href="/highlight-js/default.min.css">
 <link rel="stylesheet" href="https://raw.githubusercontent.com/DanySK/css-blur-animation/master/blur.css">
 <link href="https://fonts.googleapis.com/css?family=Roboto Mono" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css?family=Oxygen Mono" rel="stylesheet">
@@ -46,19 +46,19 @@
 <h3 id="giovanni-ciatto--giovanniciattouniboit"><a href="mailto:giovanni.ciatto@unibo.it">Giovanni Ciatto — <code>giovanni.ciatto@unibo.it</code></a></h3>
 <br>
 <p>Compiled on: 2026-12-23
- — <a href="?print-pdf&amp;pdfSeparateFragments=false"><i class="fa fa-print" aria-hidden="true"></i> printable version</a></p>
-<p><a href=".."><i class="fa fa-undo" aria-hidden="true"></i> back</a></p>
+ — <a href="/?print-pdf&amp;pdfSeparateFragments=false"><i class="fa fa-print" aria-hidden="true"></i> printable version</a></p>
+<p><a href="/"><i class="fa fa-undo" aria-hidden="true"></i> back</a></p>
 </section><section>
 <h2 id="outline">Outline</h2>
 <ol>
-<li><a href="#/preliminaries">Preliminaries</a>: <em>software platforms, API and runtimes, platform choice, technological silos</em></li>
-<li><a href="#/mp-approaches">Approaches</a>: <em>write once, build anywhere</em> vs. <em>write first, wrap elsewhere</em></li>
-<li><a href="#/kotlin-mp">Write once, build anywhere with Kotlin</a>: <em>targets, project structure, build configuration, <code>expect</code>/<code>actual</code></em></li>
-<li><a href="#/running-example">Running example</a>: <em>a multi-platform CSV library, for the JVM and JS</em></li>
-<li><a href="#/kotlin-interop">Calling Kotlin from other platforms</a>: <em>Kotlin–Java and Kotlin–JS mappings</em></li>
-<li><a href="#/mp-cicd">Multi-platform CI/CD</a>: <em>testing and releasing on several platforms</em></li>
-<li><a href="#/jpype">Write first, wrap elsewhere with JPype</a>: <em>wrapping the JVM library into a Pythonic package</em></li>
-<li><a href="#/wrap-up">Wrap-up</a>: <em>comparing the two approaches</em></li>
+<li><a href="/12-multiplatform/#/preliminaries">Preliminaries</a>: <em>software platforms, API and runtimes, platform choice, technological silos</em></li>
+<li><a href="/12-multiplatform/#/mp-approaches">Approaches</a>: <em>write once, build anywhere</em> vs. <em>write first, wrap elsewhere</em></li>
+<li><a href="/12-multiplatform/#/kotlin-mp">Write once, build anywhere with Kotlin</a>: <em>targets, project structure, build configuration, <code>expect</code>/<code>actual</code></em></li>
+<li><a href="/12-multiplatform/#/running-example">Running example</a>: <em>a multi-platform CSV library, for the JVM and JS</em></li>
+<li><a href="/12-multiplatform/#/kotlin-interop">Calling Kotlin from other platforms</a>: <em>Kotlin–Java and Kotlin–JS mappings</em></li>
+<li><a href="/12-multiplatform/#/mp-cicd">Multi-platform CI/CD</a>: <em>testing and releasing on several platforms</em></li>
+<li><a href="/12-multiplatform/#/jpype">Write first, wrap elsewhere with JPype</a>: <em>wrapping the JVM library into a Pythonic package</em></li>
+<li><a href="/12-multiplatform/#/wrap-up">Wrap-up</a>: <em>comparing the two approaches</em></li>
 </ol>
 <blockquote>
 <p>Example code: <a href="https://github.com/unibo-spe/multiplatform-example"><code>unibo-spe/multiplatform-example</code></a></p>
@@ -346,7 +346,7 @@ and the <strong>runtime</strong> supporting the execution of those applications<
 </ul>
 </li>
 </ul>
-<p>Run the <a href="platform-examples/jvm/DesignDecisions.java">full example</a>:</p>
+<p>Run the <a href="/12-multiplatform/platform-examples/jvm/DesignDecisions.java">full example</a>:</p>
 <p><code>java -ea DesignDecisions.java</code></p>
 </div>
 <div class="col col-7 platform-code ">
@@ -391,7 +391,7 @@ and the <strong>runtime</strong> supporting the execution of those applications<
 <li><strong>Technical protocols</strong>: <code>Iterable</code> enables the enhanced <code>for</code> loop</li>
 <li>Collections accept <code>Collection</code>; variadic <code>String...</code> is a <code>String[]</code></li>
 </ul>
-<p><a href="platform-examples/jvm/CsvRow.java">Full code</a>, including a <code>main</code> and assertions</p>
+<p><a href="/12-multiplatform/platform-examples/jvm/CsvRow.java">Full code</a>, including a <code>main</code> and assertions</p>
 </div>
 <div class="col col-7 platform-code ">
     <div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="nohighlight" data-noescape=""><span style="display:flex;"><span><span style="color:#080;font-weight:bold">package</span><span style="color:#bbb"> </span><span style="color:#b06;font-weight:bold">it.unibo.spe</span>;<span style="color:#bbb">
@@ -629,7 +629,7 @@ and the <strong>runtime</strong> supporting the execution of those applications<
 </ul>
 </li>
 </ul>
-<p>Run the <a href="platform-examples/python/design_decisions.py">full example</a>:</p>
+<p>Run the <a href="/12-multiplatform/platform-examples/python/design_decisions.py">full example</a>:</p>
 <p><code>python3 design_decisions.py</code></p>
 </div>
 <div class="col col-7 platform-code ">
@@ -668,7 +668,7 @@ and the <strong>runtime</strong> supporting the execution of those applications<
 <li><strong>Duck typing</strong>: same function accepts our object or a built-in list</li>
 <li><code>*values</code> → tuple; <code>**metadata</code> → dictionary</li>
 </ul>
-<p><a href="platform-examples/python/csv_row.py">Full code</a>, including assertions</p>
+<p><a href="/12-multiplatform/platform-examples/python/csv_row.py">Full code</a>, including assertions</p>
 </div>
 <div class="col col-7 platform-code ">
     <div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="nohighlight" data-noescape=""><span style="display:flex;"><span><span style="color:#080;font-weight:bold">class</span> <span style="color:#b06;font-weight:bold">CsvRow</span>:  <span style="color:#888"># PascalCase type name</span>
@@ -758,7 +758,7 @@ and the <strong>runtime</strong> supporting the execution of those applications<
 </ul>
 </li>
 </ul>
-<p>Run the <a href="platform-examples/node/design-decisions.mjs">full example</a>:</p>
+<p>Run the <a href="/12-multiplatform/platform-examples/node/design-decisions.mjs">full example</a>:</p>
 <p><code>node design-decisions.mjs</code></p>
 </div>
 <div class="col col-7 platform-code ">
@@ -799,7 +799,7 @@ and the <strong>runtime</strong> supporting the execution of those applications<
 <li><strong>Duck typing</strong> and the iterable protocol (<code>Symbol.iterator</code>)</li>
 <li>Rest parameters → arrays; <code>.mjs</code> explicitly selects ES modules</li>
 </ul>
-<p><a href="platform-examples/node/csv-row.mjs">Full code</a>, including assertions</p>
+<p><a href="/12-multiplatform/platform-examples/node/csv-row.mjs">Full code</a>, including assertions</p>
 </div>
 <div class="col col-7 platform-code ">
     <div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="nohighlight" data-noescape=""><span style="display:flex;"><span><span style="color:#080;font-weight:bold">export</span> <span style="color:#080;font-weight:bold">class</span> CsvRow { <span style="color:#888">// PascalCase type name
@@ -916,7 +916,7 @@ Intuitively, the bigger the space, the more <em>effort</em> is required to build
 </ul>
 </li>
 <li>
-<p>Both are typically automated via CI <em>build matrices</em> (cf. <a href="../07-ci/">CI lecture</a>)</p>
+<p>Both are typically automated via CI <em>build matrices</em> (cf. <a href="/07-ci/">CI lecture</a>)</p>
 </li>
 </ul>
 </section><section>
@@ -932,7 +932,7 @@ Intuitively, the bigger the space, the more <em>effort</em> is required to build
 <p><em>Repositories</em> are platform-specific…</p>
 </li>
 <li>
-<p>… <em>release</em> is therefore platform specific (cf. <a href="../05-version-selection/">version selection</a> and <a href="../07-ci/">CI</a>)</p>
+<p>… <em>release</em> is therefore platform specific (cf. <a href="/05-version-selection/">version selection</a> and <a href="/07-ci/">CI</a>)</p>
 </li>
 </ul>
 
@@ -1467,7 +1467,7 @@ Intuitively, the bigger the space, the more <em>effort</em> is required to build
 <h2 id="gradle-as-the-tool-for-build-automation"><strong>Gradle</strong> as the tool for build automation</h2>
 <ul>
 <li>
-<p>Building a multi-platform Kotlin project is supported via <a href="https://gradle.org/">Gradle</a> (cf. <a href="../04-build-automation/">build automation</a>)</p>
+<p>Building a multi-platform Kotlin project is supported via <a href="https://gradle.org/">Gradle</a> (cf. <a href="/04-build-automation/">build automation</a>)</p>
 <ul>
 <li>JetBrains’ <a href="https://github.com/JetBrains/amper">Amper</a> is an experimental alternative</li>
 </ul>
@@ -1727,7 +1727,7 @@ Intuitively, the bigger the space, the more <em>effort</em> is required to build
 </ul>
 </section><section>
 <h2 id="gradle-tasks-for-multi-platform-projects-pt-1">Gradle tasks for multi-platform projects (pt. 1)</h2>
-<p>Let <code>T</code> denote the target name (e.g. <code>jvm</code>, <code>js</code>, etc.); recall Gradle’s lifecycle tasks from the <a href="../04-build-automation/">build automation lecture</a></p>
+<p>Let <code>T</code> denote the target name (e.g. <code>jvm</code>, <code>js</code>, etc.); recall Gradle’s lifecycle tasks from the <a href="/04-build-automation/">build automation lecture</a></p>
 <ul>
 <li>
 <p><code>&lt;T&gt;MainClasses</code> compiles the main code for platform <code>T</code></p>
@@ -2018,7 +2018,7 @@ package "io github gciatto csv" {
 </span></span><span style="display:flex;"><span>    <span style="color:#080;font-weight:bold">val</span> <span style="color:#369;font-weight:bold">size</span>: Int
 </span></span><span style="display:flex;"><span>}</span></span></code></pre></div>
 <ul>
-<li>Please ignore the <code>@JsExport</code> and <code>@JsName</code> annotations for now, they are explained <a href="#/kotlin-interop">later</a></li>
+<li>Please ignore the <code>@JsExport</code> and <code>@JsName</code> annotations for now, they are explained <a href="/12-multiplatform/#/kotlin-interop">later</a></li>
 </ul>
 </section><section>
 <h2 id="the-header-interface">The <code>Header</code> interface</h2>
@@ -2866,7 +2866,7 @@ package "io github gciatto csv impl" {
 <li><code>FileParser</code> is an <code>internal</code> class filling the abstraction gap on the JVM</li>
 </ul>
 </li>
-<li><code>@file:JvmName</code> is explained <a href="#/kotlin-interop">later</a></li>
+<li><code>@file:JvmName</code> is explained <a href="/12-multiplatform/#/kotlin-interop">later</a></li>
 </ul>
 </section><section>
 <h2 id="time-to-go-platform-specific-on-the-js-pt-1">Time to go platform-specific on the JS (pt. 1)</h2>
@@ -2945,7 +2945,7 @@ package "io github gciatto csv impl" {
 <li>notice the <code>actual</code> keyword, and the presence of a function body</li>
 <li>notice the usage of <code>readFileSync</code> to read a file as a string in one shot</li>
 <li>notice the exploitation of common code for parsing the string into a <code>Table</code> (namely, <code>parseAsCSV</code>)</li>
-<li><code>@JsExport</code> makes the function callable from JS code (see <a href="#/kotlin-interop">later</a>)</li>
+<li><code>@JsExport</code> makes the function callable from JS code (see <a href="/12-multiplatform/#/kotlin-interop">later</a>)</li>
 <li>notice the <code>js("...")</code> magic function
 <ul>
 <li>it allows JS code to be written directly in Kotlin</li>
@@ -2960,7 +2960,7 @@ package "io github gciatto csv impl" {
 <figure><img src="/12-multiplatform/platform-code.svg" alt="Bar chart of the lines of Kotlin code per source set of csv-core: commonMain 288 (91% of main code), jvmMain 17, jsMain 13; commonTest 227 (93% of test code), jvmTest 6, jsTest 10, the latter two being the actual definitions of a test helper creating temporary files. Only the file-to-string I/O is platform-specific." width="70%">
 </figure>
 <ul>
-<li>Recall the <a href="#/platform-specific-plan">plan</a>: only the “file $\leftrightarrow$ string(s)” part is platform-specific</li>
+<li>Recall the <a href="/12-multiplatform/#/platform-specific-plan">plan</a>: only the “file $\leftrightarrow$ string(s)” part is platform-specific</li>
 </ul>
 </section><section>
 <h2 id="platform-agnostic-testing-strategy">Platform-agnostic testing (strategy)</h2>
@@ -3017,7 +3017,7 @@ package "io github gciatto csv impl" {
 </span></span><span style="display:flex;"><span>    <span style="color:#080;font-weight:bold">return</span> <span style="color:#080;font-weight:bold">file</span>.absolutePath
 </span></span><span style="display:flex;"><span>}</span></span></code></pre></div>
 <ul>
-<li>cf. documentation of method <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/io/File.html#createTempFile(java.lang.String,java.lang.String)"><code>File.createTempFile</code></a></li>
+<li>cf. documentation of method <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/io/File.html#createTempFile%28java.lang.String,java.lang.String%29"><code>File.createTempFile</code></a></li>
 </ul>
 </section><section>
 <h2 id="multi-platform-testing-preliminaries-pt-2">Multi-platform testing (preliminaries, pt. 2)</h2>
@@ -3799,7 +3799,7 @@ package "io github gciatto csv impl" {
 <section data-noprocess="" data-shortcode-slide="" id="mp-cicd">
   
 <h2 id="multi-platform-cicd">Multi-platform CI/CD</h2>
-<p>Conceptual workflow (cf. build matrices in the <a href="../07-ci/">CI lecture</a>):</p>
+<p>Conceptual workflow (cf. build matrices in the <a href="/07-ci/">CI lecture</a>):</p>
 <ol>
 <li>Check style (e.g. via <a href="https://ktlint.github.io/">KtLint</a>) of all Kotlin sources</li>
 <li>Automatic bug detection (e.g. via <a href="https://github.com/detekt/detekt">Detekt</a>)</li>
@@ -4008,7 +4008,7 @@ package "io github gciatto csv impl" {
 <li>
 <p>the only major difference is that <strong>Java classes</strong> and objects are <em>closed</em> and <strong>cannot be modified</strong></p>
 <ul>
-<li>except via <em>customisers</em> (see <a href="#/jpype-customisers">later</a>)</li>
+<li>except via <em>customisers</em> (see <a href="/12-multiplatform/#/jpype-customisers">later</a>)</li>
 </ul>
 </li>
 </ul>
@@ -5027,7 +5027,7 @@ package "io github gciatto csv impl" {
 </span></span><span style="display:flex;"><span>Csv = _csv.Csv
 </span></span><span style="display:flex;"><span>CsvJvm = _csv.CsvJvm</span></span></code></pre></div>
 <ul>
-<li>importing <code>jcsv.jvm</code> <em>starts the JVM</em> (see <a href="#/jpype-packaging">later</a>), hence it must come before any access to Java types</li>
+<li>importing <code>jcsv.jvm</code> <em>starts the JVM</em> (see <a href="/12-multiplatform/#/jpype-packaging">later</a>), hence it must come before any access to Java types</li>
 <li><code>Csv</code> and <code>CsvJvm</code> are the Java classes generated from <code>Csv.kt</code> and <code>Csv.jvm.kt</code>, thanks to <code>@file:JvmName</code></li>
 <li>this makes it possible to write <code>from jcsv import Table, Record, Header</code> on the user side</li>
 </ul>
@@ -5479,8 +5479,8 @@ package "io github gciatto csv impl" {
 <h1 id="lecture-is-over">Lecture is Over</h1>
 <br>
 <p>Compiled on: 2026-12-23
- — <a href="?print-pdf&amp;pdfSeparateFragments=false"><i class="fa fa-print" aria-hidden="true"></i> printable version</a></p>
-<p><a href="../#/toc"><i class="fa fa-undo" aria-hidden="true"></i> back to ToC</a></p>
+ — <a href="/?print-pdf&amp;pdfSeparateFragments=false"><i class="fa fa-print" aria-hidden="true"></i> printable version</a></p>
+<p><a href="/#/toc"><i class="fa fa-undo" aria-hidden="true"></i> back to ToC</a></p>
 </section>
 
   
