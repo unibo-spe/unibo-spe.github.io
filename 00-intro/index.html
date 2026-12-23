@@ -382,17 +382,19 @@ which acts as the client.</p>
 <script src="/reveal-js/dist/reveal.js"></script>
 
 
-  
-  
-  <script type="text/javascript" src="/reveal-js/dist/plugin/markdown.js"></script>
-  
-  <script type="text/javascript" src="/reveal-js/dist/plugin/highlight.js"></script>
-  
-  <script type="text/javascript" src="/reveal-js/dist/plugin/zoom.js"></script>
-  
-  
-  <script type="text/javascript" src="/reveal-js/dist/plugin/notes.js"></script>
 
+
+  
+<script type="text/javascript" src="/reveal-js/dist/plugin/markdown.js"></script>
+
+  
+<script type="text/javascript" src="/reveal-js/dist/plugin/highlight.js"></script>
+
+  
+<script type="text/javascript" src="/reveal-js/dist/plugin/zoom.js"></script>
+
+  
+<script type="text/javascript" src="/reveal-js/dist/plugin/notes.js"></script>
 
 
 
@@ -415,8 +417,11 @@ which acts as the client.</p>
   var revealHugoDefaults = { center: true, controls: true, history: true, progress: true, transition: "slide" };
 
   var revealHugoPlugins = {
-    plugins: [ RevealMarkdown, RevealHighlight, RevealNotes, RevealZoom ]
-   };
+    
+    plugins: ["RevealMarkdown","RevealHighlight","RevealZoom","RevealNotes"]
+      .map(function(name) { return window[name]; })
+      .filter(function(plugin) { return plugin; })
+  };
   var revealHugoSiteParams = JSON.parse(document.getElementById('reveal-hugo-site-params').innerHTML);
   var revealHugoPageParams = JSON.parse(document.getElementById('reveal-hugo-page-params').innerHTML);
   
@@ -432,72 +437,72 @@ which acts as the client.</p>
 
 
 
-
-
   
+    
+    
   
-
+    
+    
   
+    
+    
   
-
+    
+    
   
+    
+    
   
-
+    
+    
   
+    
+    
   
-
+    
+    
   
+    
+    
   
-
+    
+    
   
+    
+    
   
-
+    
+    
   
+    
+    
   
-
+    
+    
   
+    
+    
   
-
+    
+    
   
+    
+    
   
-
+    
+    
   
+    
+    
   
-
+    
+    
   
+    
+    
   
-
-  
-  
-
-  
-  
-
-  
-  
-
-  
-  
-
-  
-  
-
-  
-  
-
-  
-  
-
-  
-  
-
-  
-  
-
-  
-  
-
-  
+    
+    
   
 
 
